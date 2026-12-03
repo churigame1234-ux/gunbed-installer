@@ -14,9 +14,9 @@
         {
           "file": "GunbedVisuals-1.21.8-0.3.19.jar",
           "path": "1.21.8/mods/GunbedVisuals-1.21.8-0.3.19.jar",
-          "sha256": "498872c17ef468d40bbbb9c1020addb59e1333b968c55e1917726439976e0302",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.36/GunbedVisuals-1.21.8-0.3.19.jar",
-          "size": 409091
+          "sha256": "0555474e45e949bdba6827bcc6effda54eed985e548a5e793c6d7beb7c3959b9",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.37/GunbedVisuals-1.21.8-0.3.19.jar",
+          "size": 411212
         },
         {
           "file": "nuit-fabric-1.0.0-beta.1+mc1.21.8.jar",
@@ -103,9 +103,9 @@
         {
           "file": "GunbedVisuals-1.21.9-0.3.19.jar",
           "path": "1.21.9/mods/GunbedVisuals-1.21.9-0.3.19.jar",
-          "sha256": "254ab06712b74c40ad8764936e637ef12d9a56d5914a264c51220a021aa93ddf",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.36/GunbedVisuals-1.21.9-0.3.19.jar",
-          "size": 409762
+          "sha256": "04b4ef26f29a12e220045933f3422a807897e7a88aa7e3a97fa89212241c112f",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.37/GunbedVisuals-1.21.9-0.3.19.jar",
+          "size": 411891
         },
         {
           "file": "nuit-fabric-1.21.9-1.0.0-beta.1+gunbed.1.21.9.jar",
@@ -192,9 +192,9 @@
         {
           "file": "GunbedVisuals-1.21.10-0.3.19.jar",
           "path": "1.21.10/mods/GunbedVisuals-1.21.10-0.3.19.jar",
-          "sha256": "8fc01fc6824aaa3a36331069185e971acec31d9294b192212ff64220cc6167e8",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.36/GunbedVisuals-1.21.10-0.3.19.jar",
-          "size": 409764
+          "sha256": "74d28d8ffd0f765b0337dcbe9e170ab01ef7ac2e917e55a44c7b1149979c8a4e",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.37/GunbedVisuals-1.21.10-0.3.19.jar",
+          "size": 411893
         },
         {
           "file": "nuit-fabric-1.21.10-1.0.0-beta.1+gunbed.1.21.10.jar",
@@ -281,9 +281,9 @@
         {
           "file": "GunbedVisuals-1.21.11-0.3.19.jar",
           "path": "1.21.11/mods/GunbedVisuals-1.21.11-0.3.19.jar",
-          "sha256": "7d8b92a403f716dea3e09b2cc6cb7ba2d201f260566c354ad8897ce8400d3e3d",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.36/GunbedVisuals-1.21.11-0.3.19.jar",
-          "size": 409783
+          "sha256": "71150883938aaee0da5b65c8e1257b6ae277f21f58cba910a7139c27143076e4",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.37/GunbedVisuals-1.21.11-0.3.19.jar",
+          "size": 411908
         },
         {
           "file": "nuit-fabric-1.0.0-beta.6+mc1.21.11.jar",
@@ -370,9 +370,9 @@
         {
           "file": "GunbedVisuals-26.1-0.3.19.jar",
           "path": "26.1/mods/GunbedVisuals-26.1-0.3.19.jar",
-          "sha256": "3c40a24e31e74fa4d21f2f2163f0a9e2f844a7aefd301c8d9ae72df06a6bfb78",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.36/GunbedVisuals-26.1-0.3.19.jar",
-          "size": 410728
+          "sha256": "e2cab1068677c09c5673da75375932b72457504e3e23614e84ff0443c8d016cf",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.37/GunbedVisuals-26.1-0.3.19.jar",
+          "size": 412862
         },
         {
           "file": "nuit-fabric-1.0.0-beta.3+mc26.1.2.jar",
@@ -453,9 +453,9 @@
         {
           "file": "GunbedVisuals-26.1.1-0.3.19.jar",
           "path": "26.1.1/mods/GunbedVisuals-26.1.1-0.3.19.jar",
-          "sha256": "02052c9e3c7b20f1ce804181a8b6c411dc1ab30fb32e66d41b8c90354e340df5",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.36/GunbedVisuals-26.1.1-0.3.19.jar",
-          "size": 410733
+          "sha256": "0185aa5cdc8ac91cc5a7fc88fecb023a4dc9d4d5f08452e2bc1c588f970fb2d2",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.37/GunbedVisuals-26.1.1-0.3.19.jar",
+          "size": 412867
         },
         {
           "file": "nuit-fabric-1.0.0-beta.3+mc26.1.2.jar",
@@ -536,9 +536,9 @@
         {
           "file": "GunbedVisuals-26.1.2-0.3.19.jar",
           "path": "26.1.2/mods/GunbedVisuals-26.1.2-0.3.19.jar",
-          "sha256": "7c7631fea8273f4a5112047348c43dd00c9b550cc5ceae555b61ac6a5e3cfa37",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.36/GunbedVisuals-26.1.2-0.3.19.jar",
-          "size": 410735
+          "sha256": "7efad7fca4c9d090b7874e3d4ebddb4af78460ff6b9e1ba20e92259f9a29791d",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.37/GunbedVisuals-26.1.2-0.3.19.jar",
+          "size": 412869
         },
         {
           "file": "nuit-fabric-1.0.0-beta.6+mc26.1.2.jar",
@@ -619,9 +619,9 @@
         {
           "file": "GunbedVisuals-26.2-0.3.19.jar",
           "path": "26.2/mods/GunbedVisuals-26.2-0.3.19.jar",
-          "sha256": "31067140edf157390f941997656990f68c0dc6e2ba0375564ba7b1c86333561a",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.36/GunbedVisuals-26.2-0.3.19.jar",
-          "size": 410752
+          "sha256": "7e2064298deff99f651ebcc7cdac36fee85ef583868d442b15807a373b5ff685",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.37/GunbedVisuals-26.2-0.3.19.jar",
+          "size": 412886
         },
         {
           "file": "nuit-fabric-1.0.0-beta.6+mc26.2.jar",
@@ -702,9 +702,9 @@
         {
           "file": "GunbedVisuals-26.3-0.3.19.jar",
           "path": "26.3/mods/GunbedVisuals-26.3-0.3.19.jar",
-          "sha256": "c8e47916cb551f6bce467d490cfd09aee1d78ab41dc59e0c6d337ae8aaacd290",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.36/GunbedVisuals-26.3-0.3.19.jar",
-          "size": 410769
+          "sha256": "3a54b3f0428862178a81fd34453b1eedbe3fafbce1b6a24ce1d824abe9498bee",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.37/GunbedVisuals-26.3-0.3.19.jar",
+          "size": 412901
         },
         {
           "file": "nuit-fabric-1.0.0-beta.6+mc26.3.jar",
