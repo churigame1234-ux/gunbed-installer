@@ -1,69 +1,69 @@
 {
-  "version": "0.3.37",
+  "version": "0.3.38",
   "client_version": "0.3.19",
-  "online_bytes": 11209161,
-  "direct_url": "files/v0.3.37/GunbedInstaller.exe",
-  "raw_url": "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.37/GunbedInstaller.exe",
-  "release_base": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.37/",
+  "online_bytes": 11208631,
+  "direct_url": "files/v0.3.38/GunbedInstaller.exe",
+  "raw_url": "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.38/GunbedInstaller.exe",
+  "release_base": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.38/",
   "archive": {
-    "url": "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.37/GunbedInstaller-0.3.37.zip",
-    "size": 10932799,
-    "sha256": "49749ca5396f6d23ef501b8d04b3fa230d3aa378720061fe9695d26216338283"
+    "url": "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.38/GunbedInstaller-0.3.38.zip",
+    "size": 10932131,
+    "sha256": "28ecdd037be7e9e64682e96b63f5899920f04b46baa379938a1846d3b2804726"
   },
   "versions": [
     {
       "version": "1.21.8",
       "file": "GunbedInstaller-1.21.8.exe",
-      "size": 11209161,
-      "sha256": "23515171ced73149371c60ac23b243446b446453d6edb0254169b6f090944762"
+      "size": 11208631,
+      "sha256": "5dd54dcfa761b3133c11430db8d43988d77a38962116dd6cb18dfe2dc081495d"
     },
     {
       "version": "1.21.9",
       "file": "GunbedInstaller-1.21.9.exe",
-      "size": 11209161,
-      "sha256": "23515171ced73149371c60ac23b243446b446453d6edb0254169b6f090944762"
+      "size": 11208631,
+      "sha256": "5dd54dcfa761b3133c11430db8d43988d77a38962116dd6cb18dfe2dc081495d"
     },
     {
       "version": "1.21.10",
       "file": "GunbedInstaller-1.21.10.exe",
-      "size": 11209161,
-      "sha256": "23515171ced73149371c60ac23b243446b446453d6edb0254169b6f090944762"
+      "size": 11208631,
+      "sha256": "5dd54dcfa761b3133c11430db8d43988d77a38962116dd6cb18dfe2dc081495d"
     },
     {
       "version": "1.21.11",
       "file": "GunbedInstaller-1.21.11.exe",
-      "size": 11209161,
-      "sha256": "23515171ced73149371c60ac23b243446b446453d6edb0254169b6f090944762"
+      "size": 11208631,
+      "sha256": "5dd54dcfa761b3133c11430db8d43988d77a38962116dd6cb18dfe2dc081495d"
     },
     {
       "version": "26.1",
       "file": "GunbedInstaller-26.1.exe",
-      "size": 11209161,
-      "sha256": "23515171ced73149371c60ac23b243446b446453d6edb0254169b6f090944762"
+      "size": 11208631,
+      "sha256": "5dd54dcfa761b3133c11430db8d43988d77a38962116dd6cb18dfe2dc081495d"
     },
     {
       "version": "26.1.1",
       "file": "GunbedInstaller-26.1.1.exe",
-      "size": 11209161,
-      "sha256": "23515171ced73149371c60ac23b243446b446453d6edb0254169b6f090944762"
+      "size": 11208631,
+      "sha256": "5dd54dcfa761b3133c11430db8d43988d77a38962116dd6cb18dfe2dc081495d"
     },
     {
       "version": "26.1.2",
       "file": "GunbedInstaller-26.1.2.exe",
-      "size": 11209161,
-      "sha256": "23515171ced73149371c60ac23b243446b446453d6edb0254169b6f090944762"
+      "size": 11208631,
+      "sha256": "5dd54dcfa761b3133c11430db8d43988d77a38962116dd6cb18dfe2dc081495d"
     },
     {
       "version": "26.2",
       "file": "GunbedInstaller-26.2.exe",
-      "size": 11209161,
-      "sha256": "23515171ced73149371c60ac23b243446b446453d6edb0254169b6f090944762"
+      "size": 11208631,
+      "sha256": "5dd54dcfa761b3133c11430db8d43988d77a38962116dd6cb18dfe2dc081495d"
     },
     {
       "version": "26.3",
       "file": "GunbedInstaller-26.3.exe",
-      "size": 11209161,
-      "sha256": "23515171ced73149371c60ac23b243446b446453d6edb0254169b6f090944762"
+      "size": 11208631,
+      "sha256": "5dd54dcfa761b3133c11430db8d43988d77a38962116dd6cb18dfe2dc081495d"
     }
   ],
   "shared_assets_version": "0.3.20"
