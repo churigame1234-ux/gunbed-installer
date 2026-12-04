@@ -1,6 +1,6 @@
 {
-  "tag": "v0.3.43",
-  "asset_base": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.43",
+  "tag": "v0.3.44",
+  "asset_base": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.44",
   "sources": {
     "GunbedVisuals-source.zip": {
       "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.13/GunbedVisuals-source.zip",
@@ -65,15 +65,15 @@
       ]
     },
     "Zombie-renewal-source.zip": {
-      "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.43/Zombie-renewal-source.zip",
-      "sha256": "d3aca5a0a4676a520904e8b41ed614699d0905af9f4a745647bd49e7d14fcbef",
-      "size": 835121,
+      "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.44/Zombie-renewal-source.zip",
+      "sha256": "0324b00875c234241831d7ac2cb1727548f49c42de1a97aa0ff90983a0eb1173",
+      "size": 838228,
       "mirrors": [
-        "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.43/Zombie-renewal-source.zip"
+        "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.44/Zombie-renewal-source.zip"
       ]
     }
   },
-  "client_version": "0.3.19-zombie-r22",
+  "client_version": "0.3.19-zombie-r23",
   "mirrors": {
     "24c2c9c7fa1f969982ddf142a5f17b356b88a5eb1cb1ece9c287a588f3451233": [
       "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.13/fabric-api-0.136.1+1.21.8.jar",
@@ -1202,9 +1202,46 @@
     "0c21a252390ecb6eb15b1e71429be70ef1f6e427144bf81a8a296259a5765526": [
       "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.43/GunbedVisuals-26.3-0.3.19.jar",
       "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.43/GunbedVisuals-26.3-0.3.19.jar"
+    ],
+    "ce8a9494f1b6b70dda92598bea848602b30c46ac3b869218ea5b8ae87a56e47b": [
+      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.44/GunbedVisuals-1.21.8-0.3.19.jar",
+      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.44/GunbedVisuals-1.21.8-0.3.19.jar"
+    ],
+    "c358deda08743b53df80b4cfee2667228f3bfc8bfcead21f00f2d9e298e78a56": [
+      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.44/GunbedVisuals-1.21.9-0.3.19.jar",
+      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.44/GunbedVisuals-1.21.9-0.3.19.jar"
+    ],
+    "0704255864fa3d5ce35e3f450a37805ffeeeb210fefe90ad40fa599e14138fbf": [
+      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.44/GunbedVisuals-1.21.10-0.3.19.jar",
+      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.44/GunbedVisuals-1.21.10-0.3.19.jar"
+    ],
+    "22dfcc40c92587412ad648f4def8781a2d9ecec4451e6de261011accaf7e7bee": [
+      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.44/GunbedVisuals-1.21.11-0.3.19.jar",
+      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.44/GunbedVisuals-1.21.11-0.3.19.jar"
+    ],
+    "c17cf09f2797828554bd00b8fe2eebbba9d592435c145f98ee9bff306bc32e83": [
+      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.44/GunbedVisuals-26.1-0.3.19.jar",
+      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.44/GunbedVisuals-26.1-0.3.19.jar"
+    ],
+    "fd046102ecdda83714f9d1d923177754e7f2cc8b66b015ba1c3e4de127ec2775": [
+      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.44/GunbedVisuals-26.1.1-0.3.19.jar",
+      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.44/GunbedVisuals-26.1.1-0.3.19.jar"
+    ],
+    "731f514f5692fd45733b89014a28eff3ebd20f8ad5d85c02f8d99f38127ae671": [
+      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.44/GunbedVisuals-26.1.2-0.3.19.jar",
+      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.44/GunbedVisuals-26.1.2-0.3.19.jar"
+    ],
+    "7288436feb99311a606ffa3ddba001dfb76aa811380ec2c29e3707c85110b233": [
+      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.44/GunbedVisuals-26.2-0.3.19.jar",
+      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.44/GunbedVisuals-26.2-0.3.19.jar"
+    ],
+    "bc556f91d988f66a6f60cd92de28ccbf3d640420e320ea6c484f60f717bdf5c1": [
+      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.44/GunbedVisuals-26.3-0.3.19.jar",
+      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.44/GunbedVisuals-26.3-0.3.19.jar"
     ]
   },
   "asset_bases": [
+    "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.44",
     "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.43",
     "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.42",
     "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.41",

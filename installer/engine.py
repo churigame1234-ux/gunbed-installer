@@ -88,9 +88,7 @@ class Installer:
             else:
                 for name in ('source/GunbedVisuals-source.zip','source/Nuit-Gunbed-ports.zip'):legal_files[name]=archive.read(name)
         assert set(incoming)==PUBLIC_IDS
-        from tissou_runtime import local_assets
-        incoming['mzs_tissou_local']=('Tissou-local.jar',local_assets(log))
-        assert set(incoming)==IDS
+        # rev23: bundled original zombie skins replace the external Tissou 2.7 download; old Tissou-local jars are still cleaned up below.
         libraries=[(entry,self.verified(entry['path'],entry['sha256'])) for entry in chosen['libraries']]
         from processes import stop_launchers
         stop_launchers(log)
