@@ -1,11 +1,11 @@
 {
-  "release": "0.3.38",
+  "release": "0.3.39",
   "loader": "0.19.5",
   "assets": "0.3.20",
   "versions": {
     "1.21.8": {
       "version": "1.21.8",
-      "filename": "Gunbed-Zombie-Modpack-1.21.8-0.3.38.zip",
+      "filename": "Gunbed-Zombie-Modpack-1.21.8-0.3.39.zip",
       "files": [
         {
           "file": "fabric-api-0.136.1+1.21.8.jar",
@@ -19,12 +19,12 @@
         },
         {
           "file": "GunbedVisuals-1.21.8-0.3.19.jar",
-          "sha256": "9d221fea2c36f65b5e85e0a3153a5c7c5e4a26e1c017994c6556195cb998400f",
-          "size": 411337,
+          "sha256": "208bb0cb1be55adf8fca8d893c98e18d8788907c4d1c07d06eb3e17586235c58",
+          "size": 484346,
           "urls": [
-            "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.38/GunbedVisuals-1.21.8-0.3.19.jar",
-            "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.38/GunbedVisuals-1.21.8-0.3.19.jar",
-            "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.38/GunbedVisuals-1.21.8-0.3.19.jar"
+            "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.39/GunbedVisuals-1.21.8-0.3.19.jar",
+            "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.39/GunbedVisuals-1.21.8-0.3.19.jar",
+            "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.39/GunbedVisuals-1.21.8-0.3.19.jar"
           ]
         },
         {
@@ -62,7 +62,7 @@
     },
     "1.21.9": {
       "version": "1.21.9",
-      "filename": "Gunbed-Zombie-Modpack-1.21.9-0.3.38.zip",
+      "filename": "Gunbed-Zombie-Modpack-1.21.9-0.3.39.zip",
       "files": [
         {
           "file": "fabric-api-0.134.1+1.21.9.jar",
@@ -76,12 +76,12 @@
         },
         {
           "file": "GunbedVisuals-1.21.9-0.3.19.jar",
-          "sha256": "57ab0d1c2d3a4db2ca06db36c8acb94e59b555d9a5ee6b6aadaee6310492f0f8",
-          "size": 412016,
+          "sha256": "8449cf0999ed038ce405fae33068b7dd332fe4fb7c32af4090a6190491d3dee8",
+          "size": 485023,
           "urls": [
-            "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.38/GunbedVisuals-1.21.9-0.3.19.jar",
-            "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.38/GunbedVisuals-1.21.9-0.3.19.jar",
-            "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.38/GunbedVisuals-1.21.9-0.3.19.jar"
+            "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.39/GunbedVisuals-1.21.9-0.3.19.jar",
+            "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.39/GunbedVisuals-1.21.9-0.3.19.jar",
+            "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.39/GunbedVisuals-1.21.9-0.3.19.jar"
           ]
         },
         {
@@ -119,7 +119,7 @@
     },
     "1.21.10": {
       "version": "1.21.10",
-      "filename": "Gunbed-Zombie-Modpack-1.21.10-0.3.38.zip",
+      "filename": "Gunbed-Zombie-Modpack-1.21.10-0.3.39.zip",
       "files": [
         {
           "file": "fabric-api-0.138.4+1.21.10.jar",
@@ -133,12 +133,12 @@
         },
         {
           "file": "GunbedVisuals-1.21.10-0.3.19.jar",
-          "sha256": "1ca45740d35742eb2edb8573eb8e13179fd5ba6fb69a16658c79ec736fc2cd0f",
-          "size": 412018,
+          "sha256": "8e09821a4590f92edb82ea0de00c00ca00f966ca52e24ce2502424363ae73a93",
+          "size": 485025,
           "urls": [
-            "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.38/GunbedVisuals-1.21.10-0.3.19.jar",
-            "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.38/GunbedVisuals-1.21.10-0.3.19.jar",
-            "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.38/GunbedVisuals-1.21.10-0.3.19.jar"
+            "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.39/GunbedVisuals-1.21.10-0.3.19.jar",
+            "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.39/GunbedVisuals-1.21.10-0.3.19.jar",
+            "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.39/GunbedVisuals-1.21.10-0.3.19.jar"
           ]
         },
         {
@@ -176,7 +176,7 @@
     },
     "1.21.11": {
       "version": "1.21.11",
-      "filename": "Gunbed-Zombie-Modpack-1.21.11-0.3.38.zip",
+      "filename": "Gunbed-Zombie-Modpack-1.21.11-0.3.39.zip",
       "files": [
         {
           "file": "fabric-api-0.141.6+1.21.11.jar",
@@ -190,12 +190,12 @@
         },
         {
           "file": "GunbedVisuals-1.21.11-0.3.19.jar",
-          "sha256": "54f2e2a8f17c41f071f5b7e2336c44492fde403791828c0b17de4647a6ec44ae",
-          "size": 412033,
+          "sha256": "4c11f8f258cdad59267bceaee4c1ccfa8f6169caaaa30346d3c8814022de5f0d",
+          "size": 485040,
           "urls": [
-            "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.38/GunbedVisuals-1.21.11-0.3.19.jar",
-            "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.38/GunbedVisuals-1.21.11-0.3.19.jar",
-            "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.38/GunbedVisuals-1.21.11-0.3.19.jar"
+            "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.39/GunbedVisuals-1.21.11-0.3.19.jar",
+            "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.39/GunbedVisuals-1.21.11-0.3.19.jar",
+            "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.39/GunbedVisuals-1.21.11-0.3.19.jar"
           ]
         },
         {
@@ -233,7 +233,7 @@
     },
     "26.1": {
       "version": "26.1",
-      "filename": "Gunbed-Zombie-Modpack-26.1-0.3.38.zip",
+      "filename": "Gunbed-Zombie-Modpack-26.1-0.3.39.zip",
       "files": [
         {
           "file": "fabric-api-0.155.3+26.1.2.jar",
@@ -247,12 +247,12 @@
         },
         {
           "file": "GunbedVisuals-26.1-0.3.19.jar",
-          "sha256": "4be98fbe09e8d986c1f0b574b8d8d1cdb48d310c55d8aaaece79f6c1d23751e2",
-          "size": 412990,
+          "sha256": "326de908eb4b325b6429532ee8dc4b191e43d9804a52c42d90b9053afa78b407",
+          "size": 486049,
           "urls": [
-            "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.38/GunbedVisuals-26.1-0.3.19.jar",
-            "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.38/GunbedVisuals-26.1-0.3.19.jar",
-            "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.38/GunbedVisuals-26.1-0.3.19.jar"
+            "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.39/GunbedVisuals-26.1-0.3.19.jar",
+            "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.39/GunbedVisuals-26.1-0.3.19.jar",
+            "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.39/GunbedVisuals-26.1-0.3.19.jar"
           ]
         },
         {
@@ -290,7 +290,7 @@
     },
     "26.1.1": {
       "version": "26.1.1",
-      "filename": "Gunbed-Zombie-Modpack-26.1.1-0.3.38.zip",
+      "filename": "Gunbed-Zombie-Modpack-26.1.1-0.3.39.zip",
       "files": [
         {
           "file": "fabric-api-0.155.3+26.1.2.jar",
@@ -304,12 +304,12 @@
         },
         {
           "file": "GunbedVisuals-26.1.1-0.3.19.jar",
-          "sha256": "f92f48540712fd6a41fbfb4d59b4efc0180330fd540816e903b91f4cd197e0a1",
-          "size": 412995,
+          "sha256": "bd74166ff601030c404d4f5ad29598dfa54d9de64051884019cfa61126b85de4",
+          "size": 486054,
           "urls": [
-            "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.38/GunbedVisuals-26.1.1-0.3.19.jar",
-            "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.38/GunbedVisuals-26.1.1-0.3.19.jar",
-            "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.38/GunbedVisuals-26.1.1-0.3.19.jar"
+            "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.39/GunbedVisuals-26.1.1-0.3.19.jar",
+            "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.39/GunbedVisuals-26.1.1-0.3.19.jar",
+            "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.39/GunbedVisuals-26.1.1-0.3.19.jar"
           ]
         },
         {
@@ -347,7 +347,7 @@
     },
     "26.1.2": {
       "version": "26.1.2",
-      "filename": "Gunbed-Zombie-Modpack-26.1.2-0.3.38.zip",
+      "filename": "Gunbed-Zombie-Modpack-26.1.2-0.3.39.zip",
       "files": [
         {
           "file": "fabric-api-0.155.3+26.1.2.jar",
@@ -361,12 +361,12 @@
         },
         {
           "file": "GunbedVisuals-26.1.2-0.3.19.jar",
-          "sha256": "0dfd3e8d130a83ee7642b8bb5c82ef2bc665aaae217a7d67597e4f5c0277f04d",
-          "size": 412997,
+          "sha256": "f2f8c208db44bd2c002f77b2b7d6b2719463c0390177e5258f2508faa288ee20",
+          "size": 486056,
           "urls": [
-            "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.38/GunbedVisuals-26.1.2-0.3.19.jar",
-            "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.38/GunbedVisuals-26.1.2-0.3.19.jar",
-            "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.38/GunbedVisuals-26.1.2-0.3.19.jar"
+            "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.39/GunbedVisuals-26.1.2-0.3.19.jar",
+            "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.39/GunbedVisuals-26.1.2-0.3.19.jar",
+            "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.39/GunbedVisuals-26.1.2-0.3.19.jar"
           ]
         },
         {
@@ -404,7 +404,7 @@
     },
     "26.2": {
       "version": "26.2",
-      "filename": "Gunbed-Zombie-Modpack-26.2-0.3.38.zip",
+      "filename": "Gunbed-Zombie-Modpack-26.2-0.3.39.zip",
       "files": [
         {
           "file": "fabric-api-0.161.0+26.2.jar",
@@ -418,12 +418,12 @@
         },
         {
           "file": "GunbedVisuals-26.2-0.3.19.jar",
-          "sha256": "18940ec769a1167f983accd30a49d1ada56c48e7f10be2aadbdbf0740b210ba7",
-          "size": 413014,
+          "sha256": "82a467474581de13ef48c642ca0787898b9263eba6f4f4def9f5ffb239f64a4d",
+          "size": 486114,
           "urls": [
-            "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.38/GunbedVisuals-26.2-0.3.19.jar",
-            "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.38/GunbedVisuals-26.2-0.3.19.jar",
-            "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.38/GunbedVisuals-26.2-0.3.19.jar"
+            "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.39/GunbedVisuals-26.2-0.3.19.jar",
+            "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.39/GunbedVisuals-26.2-0.3.19.jar",
+            "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.39/GunbedVisuals-26.2-0.3.19.jar"
           ]
         },
         {
@@ -461,7 +461,7 @@
     },
     "26.3": {
       "version": "26.3",
-      "filename": "Gunbed-Zombie-Modpack-26.3-0.3.38.zip",
+      "filename": "Gunbed-Zombie-Modpack-26.3-0.3.39.zip",
       "files": [
         {
           "file": "fabric-api-0.165.2+26.3.jar",
@@ -475,12 +475,12 @@
         },
         {
           "file": "GunbedVisuals-26.3-0.3.19.jar",
-          "sha256": "1b66e7444de1d5febd486194a0fc446d9166d4b5286f5a373c2b9fd87f26910c",
-          "size": 413029,
+          "sha256": "75e85ccbd81dfc786f37b1a7d57ba2264e2a65cdffb99093b5ed0b81da140c9d",
+          "size": 486132,
           "urls": [
-            "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.38/GunbedVisuals-26.3-0.3.19.jar",
-            "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.38/GunbedVisuals-26.3-0.3.19.jar",
-            "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.38/GunbedVisuals-26.3-0.3.19.jar"
+            "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.39/GunbedVisuals-26.3-0.3.19.jar",
+            "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.39/GunbedVisuals-26.3-0.3.19.jar",
+            "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.39/GunbedVisuals-26.3-0.3.19.jar"
           ]
         },
         {
