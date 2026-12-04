@@ -101,7 +101,7 @@ class Installer:
             if path.resolve().parent!=mods.resolve():raise ValueError('연결된 모드 파일은 자동으로 교체하지 않습니다: '+path.name)
             data=existing_mod_bytes(path);identity=mod_id(data)
             if identity in IDS:
-                if path.name!=incoming[identity][0] or data!=incoming[identity][1]:duplicates.append(path)
+                if identity not in incoming or path.name!=incoming[identity][0] or data!=incoming[identity][1]:duplicates.append(path)
             else:untouched[path.name]=digest(data)
         for name,data in incoming.values():
             existing=mods/name

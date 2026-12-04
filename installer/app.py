@@ -184,7 +184,7 @@ def show_installer(engine, root, args):
 
     paths.bind("<Configure>", wrap_paths)
     ttk.Separator(options).pack(fill="x", pady=8)
-    ttk.Label(options, text="필수 모드 6종만 백업 후 교체해요. 다른 모드·설정·월드는 유지해요.",
+    ttk.Label(options, text="필수 모드 5종만 백업 후 교체해요. 다른 모드·설정·월드는 유지해요.",
               style="Sub.Card.TLabel", wraplength=560).pack(anchor="w")
 
     activity = ttk.Frame(frame, style="Card.TFrame", padding=(17, 12))
