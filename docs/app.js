@@ -43,6 +43,7 @@ byId('server').addEventListener('click',async()=>{
 });
 function updateInstaller(data){
  document.querySelectorAll('[data-installer-version]').forEach(label=>label.textContent=data.version);
+ byId('download').href=data.direct_url;
  byId('download-size').textContent=(data.online_bytes/1048576).toFixed(1)+' MB · Windows EXE';
  byId('mirror-zip').href=data.archive.url;
  byId('installer-hash').textContent=data.versions.find(v=>v.version===selected).sha256;
@@ -67,9 +68,9 @@ byId('download').addEventListener('click',async event=>{
   status.textContent='다운로드 경로를 확인하고 있습니다…';
   const data=await metadata,entry=data.versions.find(v=>v.version===version);
   if(!entry)throw Error('지원하지 않는 버전입니다.');
-  const sources=[{url:data.direct_url,size:entry.size,sha256:entry.sha256},
-   {url:data.raw_url,size:entry.size,sha256:entry.sha256},
-   {url:data.release_base+entry.file,size:entry.size,sha256:entry.sha256}];
+  const links=[data.direct_url,data.raw_url];
+  if(data.release_base)links.push(data.release_base+entry.file);
+  const sources=links.filter(Boolean).map(url=>({url,size:entry.size,sha256:entry.sha256}));
   const result=await verifiedDownload(sources,{notify:(kind,source,received)=>{
    if(kind==='connect')status.textContent='EXE 파일을 받는 중…';
    if(kind==='progress')status.textContent='EXE 다운로드 '+Math.floor(received/source.size*100)+'%';
