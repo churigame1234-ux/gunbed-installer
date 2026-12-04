@@ -3,7 +3,7 @@ const controls=[...document.querySelectorAll('input[name="version"]')];
 const byId=id=>document.getElementById(id);
 let selected='1.21.8',busy=false;
 async function loadMetadata(file){
- for(const url of [file+'?v=20261125-zombie','https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/'+file]){
+ for(const url of [file+'?v=20261205','https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/'+file]){
   const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),10000);
   try{const response=await fetch(url,{cache:'no-store',signal:controller.signal});if(!response.ok)throw Error('metadata');return await response.json();}
   catch{}finally{clearTimeout(timer);}
@@ -38,7 +38,7 @@ controls.forEach(input=>input.addEventListener('change',()=>choose(input.value))
 const requested=new URLSearchParams(location.search).get('version');
 if(requested&&controls.some(input=>input.value===requested)){controls.find(input=>input.value===requested).checked=true;choose(requested);}
 byId('server').addEventListener('click',async()=>{
- try{await navigator.clipboard.writeText('mzs123.mcv.kr');document.querySelector('.copy-label').textContent='복사 완료 ✓';byId('copy-status').textContent='서버 주소를 복사했습니다.';setTimeout(()=>document.querySelector('.copy-label').textContent='주소 복사 ⧉',2500);}
+ try{await navigator.clipboard.writeText('mzs123.mcv.kr');document.querySelector('.copy-label').textContent='복사 완료 ✓';byId('copy-status').textContent='서버 주소를 복사했습니다.';setTimeout(()=>document.querySelector('.copy-label').textContent='주소 복사',2500);}
  catch{document.querySelector('.copy-label').textContent='mzs123.mcv.kr';byId('copy-status').textContent='서버 주소: mzs123.mcv.kr';}
 });
 function updateInstaller(data){
