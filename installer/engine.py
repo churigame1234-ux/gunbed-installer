@@ -4,7 +4,7 @@ import datetime,hashlib,json,os,shutil,uuid,zipfile
 from pathlib import Path
 from file_access import InstallAccessError,access_error,clear_readonly,preflight_files,probe_directory
 
-PUBLIC_IDS={'gunbed_visuals','gunbed_assets','fabric-api','nuit','mzs_zombie_assets'}
+PUBLIC_IDS={'gunbed_visuals','gunbed_assets','fabric-api','nuit','mzs_zombie_assets','sodium'}
 IDS=PUBLIC_IDS|{'mzs_tissou_local'}
 PROFILE_FILES=('launcher_profiles.json','launcher_profiles_microsoft_store.json')
 

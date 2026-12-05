@@ -87,10 +87,10 @@ byId('manual-download').addEventListener('click',async()=>{
   status.textContent='수동 설치 모드 정보를 확인하고 있습니다…';
   const data=await manualMetadata,entry=data.versions[version];
   const blob=await GunbedManualPack.prepare(entry,data,verifiedDownload,(kind,n,file,received)=>{
-   if(kind==='file'||kind==='connect')status.textContent='모드 '+(n+1)+'/5 다운로드 · '+file.file;
-   if(kind==='progress')status.textContent='모드 '+(n+1)+'/5 · '+Math.floor(received/file.size*100)+'% · '+file.file;
-   if(kind==='fallback')status.textContent='모드 '+(n+1)+'/5 연결 지연 · 대체 경로로 전환합니다…';
-   if(kind==='zip')status.textContent='모드 5개 검증 완료 · ZIP으로 묶고 있습니다…';
+   if(kind==='file'||kind==='connect')status.textContent='모드 '+(n+1)+'/'+entry.files.length+' 다운로드 · '+file.file;
+   if(kind==='progress')status.textContent='모드 '+(n+1)+'/'+entry.files.length+' · '+Math.floor(received/file.size*100)+'% · '+file.file;
+   if(kind==='fallback')status.textContent='모드 '+(n+1)+'/'+entry.files.length+' 연결 지연 · 대체 경로로 전환합니다…';
+   if(kind==='zip')status.textContent='모드 '+entry.files.length+'개 검증 완료 · ZIP으로 묶고 있습니다…';
   },null);
   save(blob,entry.filename);status.textContent='수동 설치 ZIP을 저장합니다. 압축을 풀고 아래 ZIP 넣는 방법을 따라주세요.';
  }catch(error){status.textContent=error.message+' 아래 ‘모드 개별 다운로드’도 사용할 수 있습니다.';manualMetadata=loadMetadata('manual-downloads.json');manualMetadata.catch(()=>{});}

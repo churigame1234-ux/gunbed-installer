@@ -60,3 +60,7 @@ Weapons and Tactics 0.4.1 (ronmc), CurseForge file 9473780: 57 firearm presets, 
 https://www.curseforge.com/minecraft/customization/tacz-weapons-and-tactics
 https://www.curseforge.com/minecraft/mc-mods/deltaforce-melee-pack
 https://www.curseforge.com/minecraft/customization/tacz-42labs-gunpack
+
+## Sodium rendering optimization (0.3.49)
+
+The distribution bundles unmodified official Fabric releases of [Sodium](https://modrinth.com/mod/sodium) by CaffeineMC (PolyForm-Shield-1.0.0) for Minecraft 1.21.8 through 26.3 to improve rendering performance and frame pacing. Source: https://github.com/CaffeineMC/sodium . Original binaries and licence terms remain unchanged.
