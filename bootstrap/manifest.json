@@ -14,9 +14,9 @@
         {
           "file": "GunbedVisuals-1.21.8-0.3.19.jar",
           "path": "1.21.8/mods/GunbedVisuals-1.21.8-0.3.19.jar",
-          "sha256": "5aad9a9f2cbbc43ebd94ae76e588e5843a472729eca26594a5964d7f769317c9",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.49/GunbedVisuals-1.21.8-0.3.19.jar",
-          "size": 1438595
+          "sha256": "533f45ab5e6f0ef74506ddcc5f5bc9d5a792c8c20c7fb19d2a75ad52af14c09f",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.50/GunbedVisuals-1.21.8-0.3.19.jar",
+          "size": 1440092
         },
         {
           "file": "nuit-fabric-1.0.0-beta.1+mc1.21.8.jar",
@@ -42,7 +42,7 @@
           "file": "sodium-fabric-0.7.3-mc1.21.8.jar",
           "path": "1.21.8/mods/sodium-fabric-0.7.3-mc1.21.8.jar",
           "sha256": "388323a88c22a56357ff3f6b782b446ceb47006122b6bd62a9ec81b22bef2d70",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.49/sodium-fabric-0.7.3-mc1.21.8.jar",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.50/sodium-fabric-0.7.3-mc1.21.8.jar",
           "size": 1621285
         }
       ],
@@ -110,9 +110,9 @@
         {
           "file": "GunbedVisuals-1.21.9-0.3.19.jar",
           "path": "1.21.9/mods/GunbedVisuals-1.21.9-0.3.19.jar",
-          "sha256": "7a605035262b7ef16dfa6dade0fc47637d034f0580b7d70160660b5402a104f7",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.49/GunbedVisuals-1.21.9-0.3.19.jar",
-          "size": 1440849
+          "sha256": "a0acf816abcb18af5377b80cf1e81d09b6dd27776f64a83e558f3f3823e84115",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.50/GunbedVisuals-1.21.9-0.3.19.jar",
+          "size": 1442347
         },
         {
           "file": "nuit-fabric-1.21.9-1.0.0-beta.1+gunbed.1.21.9.jar",
@@ -138,7 +138,7 @@
           "file": "sodium-fabric-0.7.3-mc1.21.10.jar",
           "path": "1.21.9/mods/sodium-fabric-0.7.3-mc1.21.10.jar",
           "sha256": "b0bcfa324fa6acf8934b7bd5ad1946e5a003aab86f877d2a64af220fe284b683",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.49/sodium-fabric-0.7.3-mc1.21.10.jar",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.50/sodium-fabric-0.7.3-mc1.21.10.jar",
           "size": 1676903
         }
       ],
@@ -206,9 +206,9 @@
         {
           "file": "GunbedVisuals-1.21.10-0.3.19.jar",
           "path": "1.21.10/mods/GunbedVisuals-1.21.10-0.3.19.jar",
-          "sha256": "5844a2a70d2a8a05633fb998bb8c7889509f31471f28961e883708a6a74dfa47",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.49/GunbedVisuals-1.21.10-0.3.19.jar",
-          "size": 1441530
+          "sha256": "c3e9d91784ee3bf02a5ad420134cd5802a65678763f98a8771e7f0be36ccee64",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.50/GunbedVisuals-1.21.10-0.3.19.jar",
+          "size": 1443028
         },
         {
           "file": "nuit-fabric-1.21.10-1.0.0-beta.1+gunbed.1.21.10.jar",
@@ -234,7 +234,7 @@
           "file": "sodium-fabric-0.7.3-mc1.21.10.jar",
           "path": "1.21.10/mods/sodium-fabric-0.7.3-mc1.21.10.jar",
           "sha256": "b0bcfa324fa6acf8934b7bd5ad1946e5a003aab86f877d2a64af220fe284b683",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.49/sodium-fabric-0.7.3-mc1.21.10.jar",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.50/sodium-fabric-0.7.3-mc1.21.10.jar",
           "size": 1676903
         }
       ],
@@ -302,9 +302,9 @@
         {
           "file": "GunbedVisuals-1.21.11-0.3.19.jar",
           "path": "1.21.11/mods/GunbedVisuals-1.21.11-0.3.19.jar",
-          "sha256": "4900c5eeb0f633ec4299384b197b4456310a5e7f38b391affaa57e02e8b25d8a",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.49/GunbedVisuals-1.21.11-0.3.19.jar",
-          "size": 1439651
+          "sha256": "f8e146b368d10efa8ea42726bfe80446dea7d9b65987a616e05e68bf8db57a16",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.50/GunbedVisuals-1.21.11-0.3.19.jar",
+          "size": 1441149
         },
         {
           "file": "nuit-fabric-1.0.0-beta.6+mc1.21.11.jar",
@@ -330,7 +330,7 @@
           "file": "sodium-fabric-0.8.14-mc1.21.11.jar",
           "path": "1.21.11/mods/sodium-fabric-0.8.14-mc1.21.11.jar",
           "sha256": "fd2619eff5da6b9ba6304b8b72ac3fe132c30e0bd5d675e4581eda417a272f5d",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.49/sodium-fabric-0.8.14-mc1.21.11.jar",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.50/sodium-fabric-0.8.14-mc1.21.11.jar",
           "size": 1909150
         }
       ],
@@ -398,9 +398,9 @@
         {
           "file": "GunbedVisuals-26.1-0.3.19.jar",
           "path": "26.1/mods/GunbedVisuals-26.1-0.3.19.jar",
-          "sha256": "02f51b34088165e5f9bc0cbe441d8646a509605c10487af5a8c057e4d3cd19d5",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.49/GunbedVisuals-26.1-0.3.19.jar",
-          "size": 1441067
+          "sha256": "002e03d66d9a160b45d6efeb97c3d1acbf5a010eecd9906d765a476c9f9b057b",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.50/GunbedVisuals-26.1-0.3.19.jar",
+          "size": 1442493
         },
         {
           "file": "nuit-fabric-1.0.0-beta.3+mc26.1.2.jar",
@@ -426,7 +426,7 @@
           "file": "sodium-fabric-0.8.9-mc26.1.1.jar",
           "path": "26.1/mods/sodium-fabric-0.8.9-mc26.1.1.jar",
           "sha256": "25ad95ba787bd7ff2a0deaf20a8f4642b91e23489d0e10933693d9963a6022f2",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.49/sodium-fabric-0.8.9-mc26.1.1.jar",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.50/sodium-fabric-0.8.9-mc26.1.1.jar",
           "size": 1810286
         }
       ],
@@ -488,9 +488,9 @@
         {
           "file": "GunbedVisuals-26.1.1-0.3.19.jar",
           "path": "26.1.1/mods/GunbedVisuals-26.1.1-0.3.19.jar",
-          "sha256": "4c4a130a949272b00e611d2db1e3cea8a6dcc383dce331686afd0e185d902a98",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.49/GunbedVisuals-26.1.1-0.3.19.jar",
-          "size": 1442998
+          "sha256": "bf97c3ee3cd9ad73f875d659d0b61d887072fe4e26f28f9a2da53b4e9c0995ce",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.50/GunbedVisuals-26.1.1-0.3.19.jar",
+          "size": 1444424
         },
         {
           "file": "nuit-fabric-1.0.0-beta.3+mc26.1.2.jar",
@@ -516,7 +516,7 @@
           "file": "sodium-fabric-0.8.9-mc26.1.1.jar",
           "path": "26.1.1/mods/sodium-fabric-0.8.9-mc26.1.1.jar",
           "sha256": "25ad95ba787bd7ff2a0deaf20a8f4642b91e23489d0e10933693d9963a6022f2",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.49/sodium-fabric-0.8.9-mc26.1.1.jar",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.50/sodium-fabric-0.8.9-mc26.1.1.jar",
           "size": 1810286
         }
       ],
@@ -578,9 +578,9 @@
         {
           "file": "GunbedVisuals-26.1.2-0.3.19.jar",
           "path": "26.1.2/mods/GunbedVisuals-26.1.2-0.3.19.jar",
-          "sha256": "1882130ca0db64bb76239ef85b19ea500ffc8317ec3b411af380194b82075fc5",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.49/GunbedVisuals-26.1.2-0.3.19.jar",
-          "size": 1441074
+          "sha256": "0c181015c9256fa0d8a9d64259febbfb49c7286e470e0afa56b49b2c8a11d741",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.50/GunbedVisuals-26.1.2-0.3.19.jar",
+          "size": 1442500
         },
         {
           "file": "nuit-fabric-1.0.0-beta.6+mc26.1.2.jar",
@@ -606,7 +606,7 @@
           "file": "sodium-fabric-0.9.2-mc26.1.2.jar",
           "path": "26.1.2/mods/sodium-fabric-0.9.2-mc26.1.2.jar",
           "sha256": "dd19aaf6755788673941329cff855d89870dc9f69363c653c7f5378e799834f3",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.49/sodium-fabric-0.9.2-mc26.1.2.jar",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.50/sodium-fabric-0.9.2-mc26.1.2.jar",
           "size": 1940135
         }
       ],
@@ -668,9 +668,9 @@
         {
           "file": "GunbedVisuals-26.2-0.3.19.jar",
           "path": "26.2/mods/GunbedVisuals-26.2-0.3.19.jar",
-          "sha256": "7b8514055327e82353a3f2f7059f01b81997d6c378729e8064f07d4b99a2f7e0",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.49/GunbedVisuals-26.2-0.3.19.jar",
-          "size": 1441154
+          "sha256": "0a5ba92bb21f7d862ba2cea18d5c50882037fda68bc35e6cf4e5c9aef01bee25",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.50/GunbedVisuals-26.2-0.3.19.jar",
+          "size": 1442566
         },
         {
           "file": "nuit-fabric-1.0.0-beta.6+mc26.2.jar",
@@ -696,7 +696,7 @@
           "file": "sodium-fabric-0.9.2-mc26.2.jar",
           "path": "26.2/mods/sodium-fabric-0.9.2-mc26.2.jar",
           "sha256": "16a5e91db49750f8c046ecca3b8f2af5a28ea6f9b6581b42f123ca8fda20864f",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.49/sodium-fabric-0.9.2-mc26.2.jar",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.50/sodium-fabric-0.9.2-mc26.2.jar",
           "size": 1885572
         }
       ],
@@ -758,9 +758,9 @@
         {
           "file": "GunbedVisuals-26.3-0.3.19.jar",
           "path": "26.3/mods/GunbedVisuals-26.3-0.3.19.jar",
-          "sha256": "42fb888d6aab9fd11234674252e37506ca64ca1f6c82f17d8f7b74345f8bd868",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.49/GunbedVisuals-26.3-0.3.19.jar",
-          "size": 1442955
+          "sha256": "6d861f4eb03cbfb9f7790f1e87a9f2621e632838ff939d544c96179b40484e92",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.50/GunbedVisuals-26.3-0.3.19.jar",
+          "size": 1444338
         },
         {
           "file": "nuit-fabric-1.0.0-beta.6+mc26.3.jar",
@@ -786,7 +786,7 @@
           "file": "sodium-fabric-0.9.3-mc26.3.jar",
           "path": "26.3/mods/sodium-fabric-0.9.3-mc26.3.jar",
           "sha256": "c06c5f94b4ac23b8057ad59dbe5323cc7af91494a060f35f8edcf7c081a5194d",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.49/sodium-fabric-0.9.3-mc26.3.jar",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.50/sodium-fabric-0.9.3-mc26.3.jar",
           "size": 1914989
         }
       ],
