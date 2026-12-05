@@ -14,9 +14,9 @@
         {
           "file": "GunbedVisuals-1.21.8-0.3.19.jar",
           "path": "1.21.8/mods/GunbedVisuals-1.21.8-0.3.19.jar",
-          "sha256": "9d7efa193c819c21d451bd23c154dacfb392f1ffc30308f47e2175b43a022291",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.53/GunbedVisuals-1.21.8-0.3.19.jar",
-          "size": 1445219
+          "sha256": "751b613fa25783ec0af98845884ac5c85fa1e852e0c865d4e66a68482ca6e5a9",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.54/GunbedVisuals-1.21.8-0.3.19.jar",
+          "size": 1466427
         },
         {
           "file": "nuit-fabric-1.0.0-beta.1+mc1.21.8.jar",
@@ -34,16 +34,23 @@
         {
           "file": "ZombieAssets-0.1.0.jar",
           "path": "mods/ZombieAssets-0.1.0.jar",
-          "sha256": "9ec6d8e63a9d5f8d96cfd3cf4075d659701da03ab1649196460c74df51f39540",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.21/ZombieAssets-0.1.0.jar",
-          "size": 475804
+          "sha256": "61332211544c9450574628962ade60e185d9b0fc0e19244ba9a9480d0bcd85a0",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.54/ZombieAssets-0.1.0.jar",
+          "size": 478704
         },
         {
           "file": "sodium-fabric-0.7.3-mc1.21.8.jar",
           "path": "1.21.8/mods/sodium-fabric-0.7.3-mc1.21.8.jar",
           "sha256": "388323a88c22a56357ff3f6b782b446ceb47006122b6bd62a9ec81b22bef2d70",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.53/sodium-fabric-0.7.3-mc1.21.8.jar",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.54/sodium-fabric-0.7.3-mc1.21.8.jar",
           "size": 1621285
+        },
+        {
+          "file": "simpleblood-fabric-1.4.1-1.21.8.jar",
+          "path": "1.21.8/mods/simpleblood-fabric-1.4.1-1.21.8.jar",
+          "sha256": "bc75cc9c0f1f5fecc636d012b3a2f1eab30a627013e4c62b7813786740900712",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.54/simpleblood-fabric-1.4.1-1.21.8.jar",
+          "size": 1340708
         }
       ],
       "libraries": [
@@ -110,9 +117,9 @@
         {
           "file": "GunbedVisuals-1.21.9-0.3.19.jar",
           "path": "1.21.9/mods/GunbedVisuals-1.21.9-0.3.19.jar",
-          "sha256": "f650d0e0dd6ef9f15b479b52b8812ce10803c71ed4bbae0a9d108d2fdd4b5d62",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.53/GunbedVisuals-1.21.9-0.3.19.jar",
-          "size": 1447481
+          "sha256": "73c62a6e7e92fe7f013d3d106e77499764a8b97d6ee27717761a4af5c5487976",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.54/GunbedVisuals-1.21.9-0.3.19.jar",
+          "size": 1468700
         },
         {
           "file": "nuit-fabric-1.21.9-1.0.0-beta.1+gunbed.1.21.9.jar",
@@ -130,16 +137,23 @@
         {
           "file": "ZombieAssets-0.1.0.jar",
           "path": "mods/ZombieAssets-0.1.0.jar",
-          "sha256": "9ec6d8e63a9d5f8d96cfd3cf4075d659701da03ab1649196460c74df51f39540",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.21/ZombieAssets-0.1.0.jar",
-          "size": 475804
+          "sha256": "61332211544c9450574628962ade60e185d9b0fc0e19244ba9a9480d0bcd85a0",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.54/ZombieAssets-0.1.0.jar",
+          "size": 478704
         },
         {
           "file": "sodium-fabric-0.7.3-mc1.21.10.jar",
           "path": "1.21.9/mods/sodium-fabric-0.7.3-mc1.21.10.jar",
           "sha256": "b0bcfa324fa6acf8934b7bd5ad1946e5a003aab86f877d2a64af220fe284b683",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.53/sodium-fabric-0.7.3-mc1.21.10.jar",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.54/sodium-fabric-0.7.3-mc1.21.10.jar",
           "size": 1676903
+        },
+        {
+          "file": "simpleblood-fabric-1.4.1-1.21.9.jar",
+          "path": "1.21.9/mods/simpleblood-fabric-1.4.1-1.21.9.jar",
+          "sha256": "5c85fd120872f2cb4fde598e9c6861b5bd2d23bcd6e3ad6d634c051b204159ee",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.54/simpleblood-fabric-1.4.1-1.21.9.jar",
+          "size": 1349170
         }
       ],
       "libraries": [
@@ -206,9 +220,9 @@
         {
           "file": "GunbedVisuals-1.21.10-0.3.19.jar",
           "path": "1.21.10/mods/GunbedVisuals-1.21.10-0.3.19.jar",
-          "sha256": "70e161b6362e4e3f88b4b39f69f6fe25cf0814ff43fedb5f11982e7174d891f9",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.53/GunbedVisuals-1.21.10-0.3.19.jar",
-          "size": 1448157
+          "sha256": "95c40f7e7671e860de7f97757e58bfae17ca706e9a31b64565bb2720ff0ccc89",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.54/GunbedVisuals-1.21.10-0.3.19.jar",
+          "size": 1469378
         },
         {
           "file": "nuit-fabric-1.21.10-1.0.0-beta.1+gunbed.1.21.10.jar",
@@ -226,16 +240,23 @@
         {
           "file": "ZombieAssets-0.1.0.jar",
           "path": "mods/ZombieAssets-0.1.0.jar",
-          "sha256": "9ec6d8e63a9d5f8d96cfd3cf4075d659701da03ab1649196460c74df51f39540",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.21/ZombieAssets-0.1.0.jar",
-          "size": 475804
+          "sha256": "61332211544c9450574628962ade60e185d9b0fc0e19244ba9a9480d0bcd85a0",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.54/ZombieAssets-0.1.0.jar",
+          "size": 478704
         },
         {
           "file": "sodium-fabric-0.7.3-mc1.21.10.jar",
           "path": "1.21.10/mods/sodium-fabric-0.7.3-mc1.21.10.jar",
           "sha256": "b0bcfa324fa6acf8934b7bd5ad1946e5a003aab86f877d2a64af220fe284b683",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.53/sodium-fabric-0.7.3-mc1.21.10.jar",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.54/sodium-fabric-0.7.3-mc1.21.10.jar",
           "size": 1676903
+        },
+        {
+          "file": "simpleblood-fabric-1.4.1-1.21.10.jar",
+          "path": "1.21.10/mods/simpleblood-fabric-1.4.1-1.21.10.jar",
+          "sha256": "9062021e8f100d644a53fd8d35420bf5c0a9361588021745ccf6e2e446322593",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.54/simpleblood-fabric-1.4.1-1.21.10.jar",
+          "size": 1348639
         }
       ],
       "libraries": [
@@ -302,9 +323,9 @@
         {
           "file": "GunbedVisuals-1.21.11-0.3.19.jar",
           "path": "1.21.11/mods/GunbedVisuals-1.21.11-0.3.19.jar",
-          "sha256": "635c1c0f45be980566e4f5309ca33f91f9195c42448ed5ebedd59e3ebacf5553",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.53/GunbedVisuals-1.21.11-0.3.19.jar",
-          "size": 1446278
+          "sha256": "f03689d0014878546dc202164c3bcce01451cebc7208227044bce64661219788",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.54/GunbedVisuals-1.21.11-0.3.19.jar",
+          "size": 1467499
         },
         {
           "file": "nuit-fabric-1.0.0-beta.6+mc1.21.11.jar",
@@ -322,16 +343,23 @@
         {
           "file": "ZombieAssets-0.1.0.jar",
           "path": "mods/ZombieAssets-0.1.0.jar",
-          "sha256": "9ec6d8e63a9d5f8d96cfd3cf4075d659701da03ab1649196460c74df51f39540",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.21/ZombieAssets-0.1.0.jar",
-          "size": 475804
+          "sha256": "61332211544c9450574628962ade60e185d9b0fc0e19244ba9a9480d0bcd85a0",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.54/ZombieAssets-0.1.0.jar",
+          "size": 478704
         },
         {
           "file": "sodium-fabric-0.8.14-mc1.21.11.jar",
           "path": "1.21.11/mods/sodium-fabric-0.8.14-mc1.21.11.jar",
           "sha256": "fd2619eff5da6b9ba6304b8b72ac3fe132c30e0bd5d675e4581eda417a272f5d",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.53/sodium-fabric-0.8.14-mc1.21.11.jar",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.54/sodium-fabric-0.8.14-mc1.21.11.jar",
           "size": 1909150
+        },
+        {
+          "file": "simpleblood-fabric-1.4.0-1.21.11.jar",
+          "path": "1.21.11/mods/simpleblood-fabric-1.4.0-1.21.11.jar",
+          "sha256": "21bccd8f0f298842a9840e26b4a6afa058c7d673bd5bb0eb9745f76dbb8aa42a",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.54/simpleblood-fabric-1.4.0-1.21.11.jar",
+          "size": 1350440
         }
       ],
       "libraries": [
@@ -398,9 +426,9 @@
         {
           "file": "GunbedVisuals-26.1-0.3.19.jar",
           "path": "26.1/mods/GunbedVisuals-26.1-0.3.19.jar",
-          "sha256": "0e512611adbe6fc72b413af94c6b1e6bf3414e36076d032f9d231b060fb2a9c7",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.53/GunbedVisuals-26.1-0.3.19.jar",
-          "size": 1447584
+          "sha256": "b3ebed8024f8a957d0d481d066550560da15a619cf54a07a88be236492b30799",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.54/GunbedVisuals-26.1-0.3.19.jar",
+          "size": 1468700
         },
         {
           "file": "nuit-fabric-1.0.0-beta.3+mc26.1.2.jar",
@@ -418,16 +446,23 @@
         {
           "file": "ZombieAssets-0.1.0.jar",
           "path": "mods/ZombieAssets-0.1.0.jar",
-          "sha256": "9ec6d8e63a9d5f8d96cfd3cf4075d659701da03ab1649196460c74df51f39540",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.21/ZombieAssets-0.1.0.jar",
-          "size": 475804
+          "sha256": "61332211544c9450574628962ade60e185d9b0fc0e19244ba9a9480d0bcd85a0",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.54/ZombieAssets-0.1.0.jar",
+          "size": 478704
         },
         {
           "file": "sodium-fabric-0.8.9-mc26.1.1.jar",
           "path": "26.1/mods/sodium-fabric-0.8.9-mc26.1.1.jar",
           "sha256": "25ad95ba787bd7ff2a0deaf20a8f4642b91e23489d0e10933693d9963a6022f2",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.53/sodium-fabric-0.8.9-mc26.1.1.jar",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.54/sodium-fabric-0.8.9-mc26.1.1.jar",
           "size": 1810286
+        },
+        {
+          "file": "simpleblood-fabric-1.4.0-26.1.jar",
+          "path": "26.1/mods/simpleblood-fabric-1.4.0-26.1.jar",
+          "sha256": "47272b91ba5165949ad16b03f4796f052881b5275394ea3e92f0546a9b9b5b57",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.54/simpleblood-fabric-1.4.0-26.1.jar",
+          "size": 1360677
         }
       ],
       "libraries": [
@@ -488,9 +523,9 @@
         {
           "file": "GunbedVisuals-26.1.1-0.3.19.jar",
           "path": "26.1.1/mods/GunbedVisuals-26.1.1-0.3.19.jar",
-          "sha256": "6d47860854c6b99c22bd4180b10116ec3ee736fe1e527535d6c55bc592b533aa",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.53/GunbedVisuals-26.1.1-0.3.19.jar",
-          "size": 1449516
+          "sha256": "f504015d30830802caac3c63ff84e10ffba4b6b0bfc348279ba60bdeeab19d2c",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.54/GunbedVisuals-26.1.1-0.3.19.jar",
+          "size": 1470631
         },
         {
           "file": "nuit-fabric-1.0.0-beta.3+mc26.1.2.jar",
@@ -508,16 +543,23 @@
         {
           "file": "ZombieAssets-0.1.0.jar",
           "path": "mods/ZombieAssets-0.1.0.jar",
-          "sha256": "9ec6d8e63a9d5f8d96cfd3cf4075d659701da03ab1649196460c74df51f39540",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.21/ZombieAssets-0.1.0.jar",
-          "size": 475804
+          "sha256": "61332211544c9450574628962ade60e185d9b0fc0e19244ba9a9480d0bcd85a0",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.54/ZombieAssets-0.1.0.jar",
+          "size": 478704
         },
         {
           "file": "sodium-fabric-0.8.9-mc26.1.1.jar",
           "path": "26.1.1/mods/sodium-fabric-0.8.9-mc26.1.1.jar",
           "sha256": "25ad95ba787bd7ff2a0deaf20a8f4642b91e23489d0e10933693d9963a6022f2",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.53/sodium-fabric-0.8.9-mc26.1.1.jar",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.54/sodium-fabric-0.8.9-mc26.1.1.jar",
           "size": 1810286
+        },
+        {
+          "file": "simpleblood-fabric-1.4.0-26.1.1.jar",
+          "path": "26.1.1/mods/simpleblood-fabric-1.4.0-26.1.1.jar",
+          "sha256": "45a6988a895a28b148b8a933ec874228b87a6a9314b35b1a8aac978d183aa3b8",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.54/simpleblood-fabric-1.4.0-26.1.1.jar",
+          "size": 1360679
         }
       ],
       "libraries": [
@@ -578,9 +620,9 @@
         {
           "file": "GunbedVisuals-26.1.2-0.3.19.jar",
           "path": "26.1.2/mods/GunbedVisuals-26.1.2-0.3.19.jar",
-          "sha256": "59e025f2c8c9d7ca5bae346fa2c38770336fd144e5684e106b33ed34b96d33ee",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.53/GunbedVisuals-26.1.2-0.3.19.jar",
-          "size": 1447591
+          "sha256": "5fcdaa36d71d42aa6cff041a09dcacd71d0215ebfbdb047c40599ff673e8ec5c",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.54/GunbedVisuals-26.1.2-0.3.19.jar",
+          "size": 1468707
         },
         {
           "file": "nuit-fabric-1.0.0-beta.6+mc26.1.2.jar",
@@ -598,16 +640,23 @@
         {
           "file": "ZombieAssets-0.1.0.jar",
           "path": "mods/ZombieAssets-0.1.0.jar",
-          "sha256": "9ec6d8e63a9d5f8d96cfd3cf4075d659701da03ab1649196460c74df51f39540",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.21/ZombieAssets-0.1.0.jar",
-          "size": 475804
+          "sha256": "61332211544c9450574628962ade60e185d9b0fc0e19244ba9a9480d0bcd85a0",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.54/ZombieAssets-0.1.0.jar",
+          "size": 478704
         },
         {
           "file": "sodium-fabric-0.9.2-mc26.1.2.jar",
           "path": "26.1.2/mods/sodium-fabric-0.9.2-mc26.1.2.jar",
           "sha256": "dd19aaf6755788673941329cff855d89870dc9f69363c653c7f5378e799834f3",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.53/sodium-fabric-0.9.2-mc26.1.2.jar",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.54/sodium-fabric-0.9.2-mc26.1.2.jar",
           "size": 1940135
+        },
+        {
+          "file": "simpleblood-fabric-1.4.0-26.1.2.jar",
+          "path": "26.1.2/mods/simpleblood-fabric-1.4.0-26.1.2.jar",
+          "sha256": "c81865223e1c1a3f9f3623e6b044966cf46dbbfad21e4779dd7efcaf81b56fba",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.54/simpleblood-fabric-1.4.0-26.1.2.jar",
+          "size": 1360681
         }
       ],
       "libraries": [
@@ -668,9 +717,9 @@
         {
           "file": "GunbedVisuals-26.2-0.3.19.jar",
           "path": "26.2/mods/GunbedVisuals-26.2-0.3.19.jar",
-          "sha256": "e9f34c619388bb61ec771c7f73446c1df8ae3282a0bd47cbbd4cb3c92e27295b",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.53/GunbedVisuals-26.2-0.3.19.jar",
-          "size": 1447649
+          "sha256": "d8228c471e51dcf733bc478061f5f72349cec0faef3d93152954d0159e2ae68d",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.54/GunbedVisuals-26.2-0.3.19.jar",
+          "size": 1468764
         },
         {
           "file": "nuit-fabric-1.0.0-beta.6+mc26.2.jar",
@@ -688,16 +737,23 @@
         {
           "file": "ZombieAssets-0.1.0.jar",
           "path": "mods/ZombieAssets-0.1.0.jar",
-          "sha256": "9ec6d8e63a9d5f8d96cfd3cf4075d659701da03ab1649196460c74df51f39540",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.21/ZombieAssets-0.1.0.jar",
-          "size": 475804
+          "sha256": "61332211544c9450574628962ade60e185d9b0fc0e19244ba9a9480d0bcd85a0",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.54/ZombieAssets-0.1.0.jar",
+          "size": 478704
         },
         {
           "file": "sodium-fabric-0.9.2-mc26.2.jar",
           "path": "26.2/mods/sodium-fabric-0.9.2-mc26.2.jar",
           "sha256": "16a5e91db49750f8c046ecca3b8f2af5a28ea6f9b6581b42f123ca8fda20864f",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.53/sodium-fabric-0.9.2-mc26.2.jar",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.54/sodium-fabric-0.9.2-mc26.2.jar",
           "size": 1885572
+        },
+        {
+          "file": "simpleblood-fabric-1.4.0-26.2.jar",
+          "path": "26.2/mods/simpleblood-fabric-1.4.0-26.2.jar",
+          "sha256": "12813d62989ecdc2fba640989a4348f704314dc7c1bb11815fda5dc84b07156e",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.54/simpleblood-fabric-1.4.0-26.2.jar",
+          "size": 1360726
         }
       ],
       "libraries": [
@@ -758,9 +814,9 @@
         {
           "file": "GunbedVisuals-26.3-0.3.19.jar",
           "path": "26.3/mods/GunbedVisuals-26.3-0.3.19.jar",
-          "sha256": "f6f5bdc65b403cbc834199851c60767eaf29758187677a3bca4f333c08dc2dc4",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.53/GunbedVisuals-26.3-0.3.19.jar",
-          "size": 1449427
+          "sha256": "c277f54353301475f14fa7dc28c0f9347c439f7e89c33ef05a6481b3edffc4ee",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.54/GunbedVisuals-26.3-0.3.19.jar",
+          "size": 1470542
         },
         {
           "file": "nuit-fabric-1.0.0-beta.6+mc26.3.jar",
@@ -778,16 +834,23 @@
         {
           "file": "ZombieAssets-0.1.0.jar",
           "path": "mods/ZombieAssets-0.1.0.jar",
-          "sha256": "9ec6d8e63a9d5f8d96cfd3cf4075d659701da03ab1649196460c74df51f39540",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.21/ZombieAssets-0.1.0.jar",
-          "size": 475804
+          "sha256": "61332211544c9450574628962ade60e185d9b0fc0e19244ba9a9480d0bcd85a0",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.54/ZombieAssets-0.1.0.jar",
+          "size": 478704
         },
         {
           "file": "sodium-fabric-0.9.3-mc26.3.jar",
           "path": "26.3/mods/sodium-fabric-0.9.3-mc26.3.jar",
           "sha256": "c06c5f94b4ac23b8057ad59dbe5323cc7af91494a060f35f8edcf7c081a5194d",
-          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.53/sodium-fabric-0.9.3-mc26.3.jar",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.54/sodium-fabric-0.9.3-mc26.3.jar",
           "size": 1914989
+        },
+        {
+          "file": "simpleblood-fabric-1.4.0-26.3.jar",
+          "path": "26.3/mods/simpleblood-fabric-1.4.0-26.3.jar",
+          "sha256": "a47ed6853848e9fb9549b39c7de1ac4bace0b6707eb58e6165f2d109eea2ea07",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.54/simpleblood-fabric-1.4.0-26.3.jar",
+          "size": 1360994
         }
       ],
       "libraries": [

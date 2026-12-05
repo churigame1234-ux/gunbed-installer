@@ -64,3 +64,7 @@ https://www.curseforge.com/minecraft/customization/tacz-42labs-gunpack
 ## Sodium rendering optimization (0.3.49)
 
 The distribution bundles unmodified official Fabric releases of [Sodium](https://modrinth.com/mod/sodium) by CaffeineMC (PolyForm-Shield-1.0.0) for Minecraft 1.21.8 through 26.3 to improve rendering performance and frame pacing. Source: https://github.com/CaffeineMC/sodium . Original binaries and licence terms remain unchanged.
+
+## Simple Blood (0.3.54)
+
+Includes [Simple Blood](https://modrinth.com/mod/simple-blood) by Lythroo_ (used with author permission recorded by the server owner): official Fabric releases for Minecraft 1.21.11 through 26.3, and compatibility ports for Minecraft 1.21.8 through 1.21.10. Source: https://github.com/Lythroo/blood-mod . Original authorship and terms are retained.

@@ -1,6 +1,6 @@
 {
-  "tag": "v0.3.53",
-  "asset_base": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.53",
+  "tag": "v0.3.54",
+  "asset_base": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.54",
   "sources": {
     "GunbedVisuals-source.zip": {
       "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.13/GunbedVisuals-source.zip",
@@ -65,15 +65,15 @@
       ]
     },
     "Zombie-renewal-source.zip": {
-      "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.53/Zombie-renewal-source.zip",
-      "sha256": "e7bdf3ba0cbbd5bcd8f8f1bb6f8307217bb476b1b0f138e0b3213b09e3bd38f1",
-      "size": 922879,
+      "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.54/Zombie-renewal-source.zip",
+      "sha256": "f475450c7157c5778504cd176ba52878d914f71ad8f6403446f7a3951cdbf487",
+      "size": 933583,
       "mirrors": [
-        "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.53/Zombie-renewal-source.zip"
+        "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.54/Zombie-renewal-source.zip"
       ]
     }
   },
-  "client_version": "0.3.19-zombie-r31",
+  "client_version": "0.3.19-zombie-r32",
   "mirrors": {
     "24c2c9c7fa1f969982ddf142a5f17b356b88a5eb1cb1ece9c287a588f3451233": [
       "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.13/fabric-api-0.136.1+1.21.8.jar",
@@ -1352,16 +1352,16 @@
       "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.49/GunbedVisuals-1.21.8-0.3.19.jar"
     ],
     "388323a88c22a56357ff3f6b782b446ceb47006122b6bd62a9ec81b22bef2d70": [
-      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.53/sodium-fabric-0.7.3-mc1.21.8.jar",
-      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.53/sodium-fabric-0.7.3-mc1.21.8.jar"
+      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.54/sodium-fabric-0.7.3-mc1.21.8.jar",
+      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.54/sodium-fabric-0.7.3-mc1.21.8.jar"
     ],
     "7a605035262b7ef16dfa6dade0fc47637d034f0580b7d70160660b5402a104f7": [
       "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.49/GunbedVisuals-1.21.9-0.3.19.jar",
       "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.49/GunbedVisuals-1.21.9-0.3.19.jar"
     ],
     "b0bcfa324fa6acf8934b7bd5ad1946e5a003aab86f877d2a64af220fe284b683": [
-      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.53/sodium-fabric-0.7.3-mc1.21.10.jar",
-      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.53/sodium-fabric-0.7.3-mc1.21.10.jar"
+      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.54/sodium-fabric-0.7.3-mc1.21.10.jar",
+      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.54/sodium-fabric-0.7.3-mc1.21.10.jar"
     ],
     "5844a2a70d2a8a05633fb998bb8c7889509f31471f28961e883708a6a74dfa47": [
       "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.49/GunbedVisuals-1.21.10-0.3.19.jar",
@@ -1372,16 +1372,16 @@
       "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.49/GunbedVisuals-1.21.11-0.3.19.jar"
     ],
     "fd2619eff5da6b9ba6304b8b72ac3fe132c30e0bd5d675e4581eda417a272f5d": [
-      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.53/sodium-fabric-0.8.14-mc1.21.11.jar",
-      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.53/sodium-fabric-0.8.14-mc1.21.11.jar"
+      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.54/sodium-fabric-0.8.14-mc1.21.11.jar",
+      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.54/sodium-fabric-0.8.14-mc1.21.11.jar"
     ],
     "02f51b34088165e5f9bc0cbe441d8646a509605c10487af5a8c057e4d3cd19d5": [
       "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.49/GunbedVisuals-26.1-0.3.19.jar",
       "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.49/GunbedVisuals-26.1-0.3.19.jar"
     ],
     "25ad95ba787bd7ff2a0deaf20a8f4642b91e23489d0e10933693d9963a6022f2": [
-      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.53/sodium-fabric-0.8.9-mc26.1.1.jar",
-      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.53/sodium-fabric-0.8.9-mc26.1.1.jar"
+      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.54/sodium-fabric-0.8.9-mc26.1.1.jar",
+      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.54/sodium-fabric-0.8.9-mc26.1.1.jar"
     ],
     "4c4a130a949272b00e611d2db1e3cea8a6dcc383dce331686afd0e185d902a98": [
       "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.49/GunbedVisuals-26.1.1-0.3.19.jar",
@@ -1392,24 +1392,24 @@
       "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.49/GunbedVisuals-26.1.2-0.3.19.jar"
     ],
     "dd19aaf6755788673941329cff855d89870dc9f69363c653c7f5378e799834f3": [
-      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.53/sodium-fabric-0.9.2-mc26.1.2.jar",
-      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.53/sodium-fabric-0.9.2-mc26.1.2.jar"
+      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.54/sodium-fabric-0.9.2-mc26.1.2.jar",
+      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.54/sodium-fabric-0.9.2-mc26.1.2.jar"
     ],
     "7b8514055327e82353a3f2f7059f01b81997d6c378729e8064f07d4b99a2f7e0": [
       "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.49/GunbedVisuals-26.2-0.3.19.jar",
       "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.49/GunbedVisuals-26.2-0.3.19.jar"
     ],
     "16a5e91db49750f8c046ecca3b8f2af5a28ea6f9b6581b42f123ca8fda20864f": [
-      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.53/sodium-fabric-0.9.2-mc26.2.jar",
-      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.53/sodium-fabric-0.9.2-mc26.2.jar"
+      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.54/sodium-fabric-0.9.2-mc26.2.jar",
+      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.54/sodium-fabric-0.9.2-mc26.2.jar"
     ],
     "42fb888d6aab9fd11234674252e37506ca64ca1f6c82f17d8f7b74345f8bd868": [
       "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.49/GunbedVisuals-26.3-0.3.19.jar",
       "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.49/GunbedVisuals-26.3-0.3.19.jar"
     ],
     "c06c5f94b4ac23b8057ad59dbe5323cc7af91494a060f35f8edcf7c081a5194d": [
-      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.53/sodium-fabric-0.9.3-mc26.3.jar",
-      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.53/sodium-fabric-0.9.3-mc26.3.jar"
+      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.54/sodium-fabric-0.9.3-mc26.3.jar",
+      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.54/sodium-fabric-0.9.3-mc26.3.jar"
     ],
     "533f45ab5e6f0ef74506ddcc5f5bc9d5a792c8c20c7fb19d2a75ad52af14c09f": [
       "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.50/GunbedVisuals-1.21.8-0.3.19.jar",
@@ -1554,9 +1554,86 @@
     "f6f5bdc65b403cbc834199851c60767eaf29758187677a3bca4f333c08dc2dc4": [
       "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.53/GunbedVisuals-26.3-0.3.19.jar",
       "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.53/GunbedVisuals-26.3-0.3.19.jar"
+    ],
+    "61332211544c9450574628962ade60e185d9b0fc0e19244ba9a9480d0bcd85a0": [
+      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.54/ZombieAssets-0.1.0.jar",
+      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.54/ZombieAssets-0.1.0.jar"
+    ],
+    "751b613fa25783ec0af98845884ac5c85fa1e852e0c865d4e66a68482ca6e5a9": [
+      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.54/GunbedVisuals-1.21.8-0.3.19.jar",
+      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.54/GunbedVisuals-1.21.8-0.3.19.jar"
+    ],
+    "bc75cc9c0f1f5fecc636d012b3a2f1eab30a627013e4c62b7813786740900712": [
+      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.54/simpleblood-fabric-1.4.1-1.21.8.jar",
+      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.54/simpleblood-fabric-1.4.1-1.21.8.jar"
+    ],
+    "73c62a6e7e92fe7f013d3d106e77499764a8b97d6ee27717761a4af5c5487976": [
+      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.54/GunbedVisuals-1.21.9-0.3.19.jar",
+      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.54/GunbedVisuals-1.21.9-0.3.19.jar"
+    ],
+    "5c85fd120872f2cb4fde598e9c6861b5bd2d23bcd6e3ad6d634c051b204159ee": [
+      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.54/simpleblood-fabric-1.4.1-1.21.9.jar",
+      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.54/simpleblood-fabric-1.4.1-1.21.9.jar"
+    ],
+    "95c40f7e7671e860de7f97757e58bfae17ca706e9a31b64565bb2720ff0ccc89": [
+      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.54/GunbedVisuals-1.21.10-0.3.19.jar",
+      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.54/GunbedVisuals-1.21.10-0.3.19.jar"
+    ],
+    "9062021e8f100d644a53fd8d35420bf5c0a9361588021745ccf6e2e446322593": [
+      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.54/simpleblood-fabric-1.4.1-1.21.10.jar",
+      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.54/simpleblood-fabric-1.4.1-1.21.10.jar"
+    ],
+    "f03689d0014878546dc202164c3bcce01451cebc7208227044bce64661219788": [
+      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.54/GunbedVisuals-1.21.11-0.3.19.jar",
+      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.54/GunbedVisuals-1.21.11-0.3.19.jar"
+    ],
+    "21bccd8f0f298842a9840e26b4a6afa058c7d673bd5bb0eb9745f76dbb8aa42a": [
+      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.54/simpleblood-fabric-1.4.0-1.21.11.jar",
+      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.54/simpleblood-fabric-1.4.0-1.21.11.jar"
+    ],
+    "b3ebed8024f8a957d0d481d066550560da15a619cf54a07a88be236492b30799": [
+      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.54/GunbedVisuals-26.1-0.3.19.jar",
+      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.54/GunbedVisuals-26.1-0.3.19.jar"
+    ],
+    "47272b91ba5165949ad16b03f4796f052881b5275394ea3e92f0546a9b9b5b57": [
+      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.54/simpleblood-fabric-1.4.0-26.1.jar",
+      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.54/simpleblood-fabric-1.4.0-26.1.jar"
+    ],
+    "f504015d30830802caac3c63ff84e10ffba4b6b0bfc348279ba60bdeeab19d2c": [
+      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.54/GunbedVisuals-26.1.1-0.3.19.jar",
+      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.54/GunbedVisuals-26.1.1-0.3.19.jar"
+    ],
+    "45a6988a895a28b148b8a933ec874228b87a6a9314b35b1a8aac978d183aa3b8": [
+      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.54/simpleblood-fabric-1.4.0-26.1.1.jar",
+      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.54/simpleblood-fabric-1.4.0-26.1.1.jar"
+    ],
+    "5fcdaa36d71d42aa6cff041a09dcacd71d0215ebfbdb047c40599ff673e8ec5c": [
+      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.54/GunbedVisuals-26.1.2-0.3.19.jar",
+      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.54/GunbedVisuals-26.1.2-0.3.19.jar"
+    ],
+    "c81865223e1c1a3f9f3623e6b044966cf46dbbfad21e4779dd7efcaf81b56fba": [
+      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.54/simpleblood-fabric-1.4.0-26.1.2.jar",
+      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.54/simpleblood-fabric-1.4.0-26.1.2.jar"
+    ],
+    "d8228c471e51dcf733bc478061f5f72349cec0faef3d93152954d0159e2ae68d": [
+      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.54/GunbedVisuals-26.2-0.3.19.jar",
+      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.54/GunbedVisuals-26.2-0.3.19.jar"
+    ],
+    "12813d62989ecdc2fba640989a4348f704314dc7c1bb11815fda5dc84b07156e": [
+      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.54/simpleblood-fabric-1.4.0-26.2.jar",
+      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.54/simpleblood-fabric-1.4.0-26.2.jar"
+    ],
+    "c277f54353301475f14fa7dc28c0f9347c439f7e89c33ef05a6481b3edffc4ee": [
+      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.54/GunbedVisuals-26.3-0.3.19.jar",
+      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.54/GunbedVisuals-26.3-0.3.19.jar"
+    ],
+    "a47ed6853848e9fb9549b39c7de1ac4bace0b6707eb58e6165f2d109eea2ea07": [
+      "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.54/simpleblood-fabric-1.4.0-26.3.jar",
+      "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.54/simpleblood-fabric-1.4.0-26.3.jar"
     ]
   },
   "asset_bases": [
+    "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.54",
     "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.53",
     "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.52",
     "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.51",
