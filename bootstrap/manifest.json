@@ -1,0 +1,607 @@
+{
+  "loader": "0.19.5",
+  "versions": {
+    "1.21.8": {
+      "profile": "profiles/1.21.8.json",
+      "profile_sha256": "98af34fe8fb0cf45fd78bf0a1e3ed1380c0fd3161c8dd71bb67d0e49d5a9b888",
+      "mods": [
+        {
+          "file": "fabric-api-0.136.1+1.21.8.jar",
+          "path": "1.21.8/mods/fabric-api-0.136.1+1.21.8.jar",
+          "sha256": "24c2c9c7fa1f969982ddf142a5f17b356b88a5eb1cb1ece9c287a588f3451233",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-api-0.136.1+1.21.8.jar",
+          "size": 2269700
+        },
+        {
+          "file": "Gunbed-Zombie-1.21.8-0.3.89.jar",
+          "path": "1.21.8/mods/Gunbed-Zombie-1.21.8-0.3.89.jar",
+          "sha256": "cebd8220e0455c813e26cc6a39bce9cefbf601265c84ae984a33505d49388fbe",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/Gunbed-Zombie-1.21.8-0.3.89.jar",
+          "size": 103256816
+        }
+      ],
+      "libraries": [
+        {
+          "path": "libraries/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar",
+          "target": "org/ow2/asm/asm/9.10.1/asm-9.10.1.jar",
+          "sha256": "ed825d10ab1399c8c0cb669e688cf0c8c82629b4c8399b58352b68e92ca10fcb",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-9.10.1.jar"
+        },
+        {
+          "path": "libraries/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar",
+          "target": "org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar",
+          "sha256": "dede75a21306b65974ecd8f87114ff6970f09fb794157a4ca09ab25c888c2bfc",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-analysis-9.10.1.jar"
+        },
+        {
+          "path": "libraries/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar",
+          "target": "org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar",
+          "sha256": "6d0abefb7cbf972ea16edb37ec14835372505063a45f976ab7ea889ed9497895",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-commons-9.10.1.jar"
+        },
+        {
+          "path": "libraries/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar",
+          "target": "org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar",
+          "sha256": "3dfb0d5b6a106cd40b5b250e39935fbf2f927f4477546a5369a3ac609cf0506b",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-tree-9.10.1.jar"
+        },
+        {
+          "path": "libraries/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar",
+          "target": "org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar",
+          "sha256": "1bb99d091fba2597dc6d51193e9bbcf0d8447e7ed96bd8f0198b18152f09655c",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-util-9.10.1.jar"
+        },
+        {
+          "path": "libraries/net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar",
+          "target": "net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar",
+          "sha256": "1f0ae44db7295f8626f33b1dc0ad7f043d8954a8d6847247875fcc5dfcecc934",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-sponge-mixin-0.17.4+mixin.0.8.7.jar"
+        },
+        {
+          "path": "libraries/net/fabricmc/intermediary/1.21.8/intermediary-1.21.8.jar",
+          "target": "net/fabricmc/intermediary/1.21.8/intermediary-1.21.8.jar",
+          "sha256": "6e20d89719a0239ef93e9ee2548f1e45b61b186676d615127015474b06647395",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-intermediary-1.21.8.jar"
+        },
+        {
+          "path": "libraries/net/fabricmc/fabric-loader/0.19.5/fabric-loader-0.19.5.jar",
+          "target": "net/fabricmc/fabric-loader/0.19.5/fabric-loader-0.19.5.jar",
+          "sha256": "93044e4dd46de5d8136701292f05e868da096d2c9fddb4793e4fdbcc63efc695",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-fabric-loader-0.19.5.jar"
+        }
+      ]
+    },
+    "1.21.9": {
+      "profile": "profiles/1.21.9.json",
+      "profile_sha256": "cb07b2cf488b5a39e12d889d8964c67b7a85d6bf9bdd87a59e70d0503cea5bc1",
+      "mods": [
+        {
+          "file": "fabric-api-0.134.1+1.21.9.jar",
+          "path": "1.21.9/mods/fabric-api-0.134.1+1.21.9.jar",
+          "sha256": "43e7bf24789b5d841690d942efc274478a50fbfd943e8838f8fbc4de8162a970",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-api-0.134.1+1.21.9.jar",
+          "size": 2290371
+        },
+        {
+          "file": "Gunbed-Zombie-1.21.9-0.3.89.jar",
+          "path": "1.21.9/mods/Gunbed-Zombie-1.21.9-0.3.89.jar",
+          "sha256": "1057e779d88d4c8d3d690c1a24102fdb89ee921fe6f6e285e58eaf1d6191424e",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/Gunbed-Zombie-1.21.9-0.3.89.jar",
+          "size": 103325254
+        }
+      ],
+      "libraries": [
+        {
+          "path": "libraries/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar",
+          "target": "org/ow2/asm/asm/9.10.1/asm-9.10.1.jar",
+          "sha256": "ed825d10ab1399c8c0cb669e688cf0c8c82629b4c8399b58352b68e92ca10fcb",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-9.10.1.jar"
+        },
+        {
+          "path": "libraries/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar",
+          "target": "org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar",
+          "sha256": "dede75a21306b65974ecd8f87114ff6970f09fb794157a4ca09ab25c888c2bfc",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-analysis-9.10.1.jar"
+        },
+        {
+          "path": "libraries/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar",
+          "target": "org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar",
+          "sha256": "6d0abefb7cbf972ea16edb37ec14835372505063a45f976ab7ea889ed9497895",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-commons-9.10.1.jar"
+        },
+        {
+          "path": "libraries/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar",
+          "target": "org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar",
+          "sha256": "3dfb0d5b6a106cd40b5b250e39935fbf2f927f4477546a5369a3ac609cf0506b",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-tree-9.10.1.jar"
+        },
+        {
+          "path": "libraries/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar",
+          "target": "org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar",
+          "sha256": "1bb99d091fba2597dc6d51193e9bbcf0d8447e7ed96bd8f0198b18152f09655c",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-util-9.10.1.jar"
+        },
+        {
+          "path": "libraries/net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar",
+          "target": "net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar",
+          "sha256": "1f0ae44db7295f8626f33b1dc0ad7f043d8954a8d6847247875fcc5dfcecc934",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-sponge-mixin-0.17.4+mixin.0.8.7.jar"
+        },
+        {
+          "path": "libraries/net/fabricmc/intermediary/1.21.9/intermediary-1.21.9.jar",
+          "target": "net/fabricmc/intermediary/1.21.9/intermediary-1.21.9.jar",
+          "sha256": "f967f700e22c700e08d112b1605f3f5974d9a77ad1edbe10880fd930f8e3e047",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-intermediary-1.21.9.jar"
+        },
+        {
+          "path": "libraries/net/fabricmc/fabric-loader/0.19.5/fabric-loader-0.19.5.jar",
+          "target": "net/fabricmc/fabric-loader/0.19.5/fabric-loader-0.19.5.jar",
+          "sha256": "93044e4dd46de5d8136701292f05e868da096d2c9fddb4793e4fdbcc63efc695",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-fabric-loader-0.19.5.jar"
+        }
+      ]
+    },
+    "1.21.10": {
+      "profile": "profiles/1.21.10.json",
+      "profile_sha256": "549805b7951a0264c73e6babc5f9a12a801f9824fe3a24e6895fbfbaf5545976",
+      "mods": [
+        {
+          "file": "fabric-api-0.138.4+1.21.10.jar",
+          "path": "1.21.10/mods/fabric-api-0.138.4+1.21.10.jar",
+          "sha256": "4dd5d07067d5cf3e874d2780806c3da223819d39b28d6296c1005a36f2d0a5e4",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-api-0.138.4+1.21.10.jar",
+          "size": 2375888
+        },
+        {
+          "file": "Gunbed-Zombie-1.21.10-0.3.89.jar",
+          "path": "1.21.10/mods/Gunbed-Zombie-1.21.10-0.3.89.jar",
+          "sha256": "74015b4d8dcdeeeca74b272eaf6af2cbf6f00e0bb962f5a08459ed340e991aca",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/Gunbed-Zombie-1.21.10-0.3.89.jar",
+          "size": 103325515
+        }
+      ],
+      "libraries": [
+        {
+          "path": "libraries/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar",
+          "target": "org/ow2/asm/asm/9.10.1/asm-9.10.1.jar",
+          "sha256": "ed825d10ab1399c8c0cb669e688cf0c8c82629b4c8399b58352b68e92ca10fcb",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-9.10.1.jar"
+        },
+        {
+          "path": "libraries/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar",
+          "target": "org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar",
+          "sha256": "dede75a21306b65974ecd8f87114ff6970f09fb794157a4ca09ab25c888c2bfc",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-analysis-9.10.1.jar"
+        },
+        {
+          "path": "libraries/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar",
+          "target": "org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar",
+          "sha256": "6d0abefb7cbf972ea16edb37ec14835372505063a45f976ab7ea889ed9497895",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-commons-9.10.1.jar"
+        },
+        {
+          "path": "libraries/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar",
+          "target": "org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar",
+          "sha256": "3dfb0d5b6a106cd40b5b250e39935fbf2f927f4477546a5369a3ac609cf0506b",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-tree-9.10.1.jar"
+        },
+        {
+          "path": "libraries/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar",
+          "target": "org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar",
+          "sha256": "1bb99d091fba2597dc6d51193e9bbcf0d8447e7ed96bd8f0198b18152f09655c",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-util-9.10.1.jar"
+        },
+        {
+          "path": "libraries/net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar",
+          "target": "net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar",
+          "sha256": "1f0ae44db7295f8626f33b1dc0ad7f043d8954a8d6847247875fcc5dfcecc934",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-sponge-mixin-0.17.4+mixin.0.8.7.jar"
+        },
+        {
+          "path": "libraries/net/fabricmc/intermediary/1.21.10/intermediary-1.21.10.jar",
+          "target": "net/fabricmc/intermediary/1.21.10/intermediary-1.21.10.jar",
+          "sha256": "d11ecd24a935d06d5d84de6cea0680248f4fdb0af01c6356537f654d30b179d3",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-intermediary-1.21.10.jar"
+        },
+        {
+          "path": "libraries/net/fabricmc/fabric-loader/0.19.5/fabric-loader-0.19.5.jar",
+          "target": "net/fabricmc/fabric-loader/0.19.5/fabric-loader-0.19.5.jar",
+          "sha256": "93044e4dd46de5d8136701292f05e868da096d2c9fddb4793e4fdbcc63efc695",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-fabric-loader-0.19.5.jar"
+        }
+      ]
+    },
+    "1.21.11": {
+      "profile": "profiles/1.21.11.json",
+      "profile_sha256": "4fcbcbe569f7f221ae7ceee6645912a74f24a6c6340fce46f7946c23f827b4a4",
+      "mods": [
+        {
+          "file": "fabric-api-0.141.6+1.21.11.jar",
+          "path": "1.21.11/mods/fabric-api-0.141.6+1.21.11.jar",
+          "sha256": "bdff7fd7e220085cfad2ff9b1f40dde6534ae0b96cf378f97a374bc54cb9ed0f",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-api-0.141.6+1.21.11.jar",
+          "size": 2426039
+        },
+        {
+          "file": "Gunbed-Zombie-1.21.11-0.3.89.jar",
+          "path": "1.21.11/mods/Gunbed-Zombie-1.21.11-0.3.89.jar",
+          "sha256": "fe6edf2f4f076f7f8c0950ec042b8cef1aefae9f7709d18e697f6012dfdb901e",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/Gunbed-Zombie-1.21.11-0.3.89.jar",
+          "size": 104178329
+        }
+      ],
+      "libraries": [
+        {
+          "path": "libraries/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar",
+          "target": "org/ow2/asm/asm/9.10.1/asm-9.10.1.jar",
+          "sha256": "ed825d10ab1399c8c0cb669e688cf0c8c82629b4c8399b58352b68e92ca10fcb",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-9.10.1.jar"
+        },
+        {
+          "path": "libraries/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar",
+          "target": "org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar",
+          "sha256": "dede75a21306b65974ecd8f87114ff6970f09fb794157a4ca09ab25c888c2bfc",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-analysis-9.10.1.jar"
+        },
+        {
+          "path": "libraries/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar",
+          "target": "org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar",
+          "sha256": "6d0abefb7cbf972ea16edb37ec14835372505063a45f976ab7ea889ed9497895",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-commons-9.10.1.jar"
+        },
+        {
+          "path": "libraries/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar",
+          "target": "org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar",
+          "sha256": "3dfb0d5b6a106cd40b5b250e39935fbf2f927f4477546a5369a3ac609cf0506b",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-tree-9.10.1.jar"
+        },
+        {
+          "path": "libraries/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar",
+          "target": "org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar",
+          "sha256": "1bb99d091fba2597dc6d51193e9bbcf0d8447e7ed96bd8f0198b18152f09655c",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-util-9.10.1.jar"
+        },
+        {
+          "path": "libraries/net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar",
+          "target": "net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar",
+          "sha256": "1f0ae44db7295f8626f33b1dc0ad7f043d8954a8d6847247875fcc5dfcecc934",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-sponge-mixin-0.17.4+mixin.0.8.7.jar"
+        },
+        {
+          "path": "libraries/net/fabricmc/intermediary/1.21.11/intermediary-1.21.11.jar",
+          "target": "net/fabricmc/intermediary/1.21.11/intermediary-1.21.11.jar",
+          "sha256": "886da9b21bf26b24a18960ec868612630821f161d7e8b23cd64bbaa51298cabc",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-intermediary-1.21.11.jar"
+        },
+        {
+          "path": "libraries/net/fabricmc/fabric-loader/0.19.5/fabric-loader-0.19.5.jar",
+          "target": "net/fabricmc/fabric-loader/0.19.5/fabric-loader-0.19.5.jar",
+          "sha256": "93044e4dd46de5d8136701292f05e868da096d2c9fddb4793e4fdbcc63efc695",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-fabric-loader-0.19.5.jar"
+        }
+      ]
+    },
+    "26.1": {
+      "profile": "profiles/26.1.json",
+      "profile_sha256": "2d0b8dfa8ca6bc55600461dac746f0bfdd063ddc09acc274d7fa956e4ab30c65",
+      "mods": [
+        {
+          "file": "fabric-api-0.155.3+26.1.2.jar",
+          "path": "26.1/mods/fabric-api-0.155.3+26.1.2.jar",
+          "sha256": "7fe7bea3dbb7b2e9ff998ab583130cd62fab22ab8a5229656ff14b2e648c91dd",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-api-0.155.3+26.1.2.jar",
+          "size": 2521340
+        },
+        {
+          "file": "Gunbed-Zombie-26.1-0.3.89.jar",
+          "path": "26.1/mods/Gunbed-Zombie-26.1-0.3.89.jar",
+          "sha256": "319f1fff05631ae042ca233a76541133fecd50e04d16e0e3c6b7299605f98ffb",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/Gunbed-Zombie-26.1-0.3.89.jar",
+          "size": 104094908
+        }
+      ],
+      "libraries": [
+        {
+          "path": "libraries/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar",
+          "target": "org/ow2/asm/asm/9.10.1/asm-9.10.1.jar",
+          "sha256": "ed825d10ab1399c8c0cb669e688cf0c8c82629b4c8399b58352b68e92ca10fcb",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-9.10.1.jar"
+        },
+        {
+          "path": "libraries/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar",
+          "target": "org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar",
+          "sha256": "dede75a21306b65974ecd8f87114ff6970f09fb794157a4ca09ab25c888c2bfc",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-analysis-9.10.1.jar"
+        },
+        {
+          "path": "libraries/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar",
+          "target": "org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar",
+          "sha256": "6d0abefb7cbf972ea16edb37ec14835372505063a45f976ab7ea889ed9497895",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-commons-9.10.1.jar"
+        },
+        {
+          "path": "libraries/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar",
+          "target": "org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar",
+          "sha256": "3dfb0d5b6a106cd40b5b250e39935fbf2f927f4477546a5369a3ac609cf0506b",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-tree-9.10.1.jar"
+        },
+        {
+          "path": "libraries/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar",
+          "target": "org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar",
+          "sha256": "1bb99d091fba2597dc6d51193e9bbcf0d8447e7ed96bd8f0198b18152f09655c",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-util-9.10.1.jar"
+        },
+        {
+          "path": "libraries/net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar",
+          "target": "net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar",
+          "sha256": "1f0ae44db7295f8626f33b1dc0ad7f043d8954a8d6847247875fcc5dfcecc934",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-sponge-mixin-0.17.4+mixin.0.8.7.jar"
+        },
+        {
+          "path": "libraries/net/fabricmc/fabric-loader/0.19.5/fabric-loader-0.19.5.jar",
+          "target": "net/fabricmc/fabric-loader/0.19.5/fabric-loader-0.19.5.jar",
+          "sha256": "93044e4dd46de5d8136701292f05e868da096d2c9fddb4793e4fdbcc63efc695",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-fabric-loader-0.19.5.jar"
+        }
+      ]
+    },
+    "26.1.1": {
+      "profile": "profiles/26.1.1.json",
+      "profile_sha256": "56f85d1b2134e6b81dc25e9955ab8cd76d6340070ed0454a6781c850b5d8383d",
+      "mods": [
+        {
+          "file": "fabric-api-0.155.3+26.1.2.jar",
+          "path": "26.1.1/mods/fabric-api-0.155.3+26.1.2.jar",
+          "sha256": "7fe7bea3dbb7b2e9ff998ab583130cd62fab22ab8a5229656ff14b2e648c91dd",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-api-0.155.3+26.1.2.jar",
+          "size": 2521340
+        },
+        {
+          "file": "Gunbed-Zombie-26.1.1-0.3.89.jar",
+          "path": "26.1.1/mods/Gunbed-Zombie-26.1.1-0.3.89.jar",
+          "sha256": "7287580390e64d8197bb9fd38770d2f8a37bc33baec42f169046ec754258f79f",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/Gunbed-Zombie-26.1.1-0.3.89.jar",
+          "size": 104096813
+        }
+      ],
+      "libraries": [
+        {
+          "path": "libraries/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar",
+          "target": "org/ow2/asm/asm/9.10.1/asm-9.10.1.jar",
+          "sha256": "ed825d10ab1399c8c0cb669e688cf0c8c82629b4c8399b58352b68e92ca10fcb",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-9.10.1.jar"
+        },
+        {
+          "path": "libraries/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar",
+          "target": "org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar",
+          "sha256": "dede75a21306b65974ecd8f87114ff6970f09fb794157a4ca09ab25c888c2bfc",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-analysis-9.10.1.jar"
+        },
+        {
+          "path": "libraries/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar",
+          "target": "org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar",
+          "sha256": "6d0abefb7cbf972ea16edb37ec14835372505063a45f976ab7ea889ed9497895",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-commons-9.10.1.jar"
+        },
+        {
+          "path": "libraries/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar",
+          "target": "org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar",
+          "sha256": "3dfb0d5b6a106cd40b5b250e39935fbf2f927f4477546a5369a3ac609cf0506b",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-tree-9.10.1.jar"
+        },
+        {
+          "path": "libraries/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar",
+          "target": "org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar",
+          "sha256": "1bb99d091fba2597dc6d51193e9bbcf0d8447e7ed96bd8f0198b18152f09655c",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-util-9.10.1.jar"
+        },
+        {
+          "path": "libraries/net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar",
+          "target": "net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar",
+          "sha256": "1f0ae44db7295f8626f33b1dc0ad7f043d8954a8d6847247875fcc5dfcecc934",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-sponge-mixin-0.17.4+mixin.0.8.7.jar"
+        },
+        {
+          "path": "libraries/net/fabricmc/fabric-loader/0.19.5/fabric-loader-0.19.5.jar",
+          "target": "net/fabricmc/fabric-loader/0.19.5/fabric-loader-0.19.5.jar",
+          "sha256": "93044e4dd46de5d8136701292f05e868da096d2c9fddb4793e4fdbcc63efc695",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-fabric-loader-0.19.5.jar"
+        }
+      ]
+    },
+    "26.1.2": {
+      "profile": "profiles/26.1.2.json",
+      "profile_sha256": "c6c0ae280937929fd58fd278b7cef37ede5cb48b696499080bedccaad2ade741",
+      "mods": [
+        {
+          "file": "fabric-api-0.155.3+26.1.2.jar",
+          "path": "26.1.2/mods/fabric-api-0.155.3+26.1.2.jar",
+          "sha256": "7fe7bea3dbb7b2e9ff998ab583130cd62fab22ab8a5229656ff14b2e648c91dd",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-api-0.155.3+26.1.2.jar",
+          "size": 2521340
+        },
+        {
+          "file": "Gunbed-Zombie-26.1.2-0.3.89.jar",
+          "path": "26.1.2/mods/Gunbed-Zombie-26.1.2-0.3.89.jar",
+          "sha256": "5aa86c226fd2d97261362cc817d3d850497d9db161d3e3b0b5c90b27fbe88425",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/Gunbed-Zombie-26.1.2-0.3.89.jar",
+          "size": 104250306
+        }
+      ],
+      "libraries": [
+        {
+          "path": "libraries/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar",
+          "target": "org/ow2/asm/asm/9.10.1/asm-9.10.1.jar",
+          "sha256": "ed825d10ab1399c8c0cb669e688cf0c8c82629b4c8399b58352b68e92ca10fcb",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-9.10.1.jar"
+        },
+        {
+          "path": "libraries/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar",
+          "target": "org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar",
+          "sha256": "dede75a21306b65974ecd8f87114ff6970f09fb794157a4ca09ab25c888c2bfc",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-analysis-9.10.1.jar"
+        },
+        {
+          "path": "libraries/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar",
+          "target": "org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar",
+          "sha256": "6d0abefb7cbf972ea16edb37ec14835372505063a45f976ab7ea889ed9497895",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-commons-9.10.1.jar"
+        },
+        {
+          "path": "libraries/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar",
+          "target": "org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar",
+          "sha256": "3dfb0d5b6a106cd40b5b250e39935fbf2f927f4477546a5369a3ac609cf0506b",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-tree-9.10.1.jar"
+        },
+        {
+          "path": "libraries/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar",
+          "target": "org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar",
+          "sha256": "1bb99d091fba2597dc6d51193e9bbcf0d8447e7ed96bd8f0198b18152f09655c",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-util-9.10.1.jar"
+        },
+        {
+          "path": "libraries/net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar",
+          "target": "net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar",
+          "sha256": "1f0ae44db7295f8626f33b1dc0ad7f043d8954a8d6847247875fcc5dfcecc934",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-sponge-mixin-0.17.4+mixin.0.8.7.jar"
+        },
+        {
+          "path": "libraries/net/fabricmc/fabric-loader/0.19.5/fabric-loader-0.19.5.jar",
+          "target": "net/fabricmc/fabric-loader/0.19.5/fabric-loader-0.19.5.jar",
+          "sha256": "93044e4dd46de5d8136701292f05e868da096d2c9fddb4793e4fdbcc63efc695",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-fabric-loader-0.19.5.jar"
+        }
+      ]
+    },
+    "26.2": {
+      "profile": "profiles/26.2.json",
+      "profile_sha256": "ee02d71526f7022e3ac9935574e90ba101562c733aa3bd60d93507cb7e5a6e12",
+      "mods": [
+        {
+          "file": "fabric-api-0.161.0+26.2.jar",
+          "path": "26.2/mods/fabric-api-0.161.0+26.2.jar",
+          "sha256": "e5b858ceb13290c274e31cb888ff5a1a40cb91067e7ffab0b5b775aec51e216a",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-api-0.161.0+26.2.jar",
+          "size": 2566123
+        },
+        {
+          "file": "Gunbed-Zombie-26.2-0.3.89.jar",
+          "path": "26.2/mods/Gunbed-Zombie-26.2-0.3.89.jar",
+          "sha256": "b2b9c6954f4cd97ccad4949fa5ffbcc37f585d1f07b7c838dae13ab89dc65d84",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/Gunbed-Zombie-26.2-0.3.89.jar",
+          "size": 104198507
+        }
+      ],
+      "libraries": [
+        {
+          "path": "libraries/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar",
+          "target": "org/ow2/asm/asm/9.10.1/asm-9.10.1.jar",
+          "sha256": "ed825d10ab1399c8c0cb669e688cf0c8c82629b4c8399b58352b68e92ca10fcb",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-9.10.1.jar"
+        },
+        {
+          "path": "libraries/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar",
+          "target": "org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar",
+          "sha256": "dede75a21306b65974ecd8f87114ff6970f09fb794157a4ca09ab25c888c2bfc",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-analysis-9.10.1.jar"
+        },
+        {
+          "path": "libraries/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar",
+          "target": "org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar",
+          "sha256": "6d0abefb7cbf972ea16edb37ec14835372505063a45f976ab7ea889ed9497895",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-commons-9.10.1.jar"
+        },
+        {
+          "path": "libraries/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar",
+          "target": "org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar",
+          "sha256": "3dfb0d5b6a106cd40b5b250e39935fbf2f927f4477546a5369a3ac609cf0506b",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-tree-9.10.1.jar"
+        },
+        {
+          "path": "libraries/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar",
+          "target": "org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar",
+          "sha256": "1bb99d091fba2597dc6d51193e9bbcf0d8447e7ed96bd8f0198b18152f09655c",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-util-9.10.1.jar"
+        },
+        {
+          "path": "libraries/net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar",
+          "target": "net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar",
+          "sha256": "1f0ae44db7295f8626f33b1dc0ad7f043d8954a8d6847247875fcc5dfcecc934",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-sponge-mixin-0.17.4+mixin.0.8.7.jar"
+        },
+        {
+          "path": "libraries/net/fabricmc/fabric-loader/0.19.5/fabric-loader-0.19.5.jar",
+          "target": "net/fabricmc/fabric-loader/0.19.5/fabric-loader-0.19.5.jar",
+          "sha256": "93044e4dd46de5d8136701292f05e868da096d2c9fddb4793e4fdbcc63efc695",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-fabric-loader-0.19.5.jar"
+        }
+      ]
+    },
+    "26.3": {
+      "profile": "profiles/26.3.json",
+      "profile_sha256": "b0eb752bf4fbfeab298ccea7650342a09170cd11d02ddab28ac19c4c34dc298a",
+      "mods": [
+        {
+          "file": "fabric-api-0.165.2+26.3.jar",
+          "path": "26.3/mods/fabric-api-0.165.2+26.3.jar",
+          "sha256": "2612a078a5daa06d9a14cabad40fe66de36b8cb22ee8cdf346d5d9894478c392",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-api-0.165.2+26.3.jar",
+          "size": 1779306
+        },
+        {
+          "file": "Gunbed-Zombie-26.3-0.3.89.jar",
+          "path": "26.3/mods/Gunbed-Zombie-26.3-0.3.89.jar",
+          "sha256": "e2220fce720b15524851ae8b23edcdb5ac40d2cf86d03057a1f0f6657bff2e4b",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/Gunbed-Zombie-26.3-0.3.89.jar",
+          "size": 104232050
+        }
+      ],
+      "libraries": [
+        {
+          "path": "libraries/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar",
+          "target": "org/ow2/asm/asm/9.10.1/asm-9.10.1.jar",
+          "sha256": "ed825d10ab1399c8c0cb669e688cf0c8c82629b4c8399b58352b68e92ca10fcb",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-9.10.1.jar"
+        },
+        {
+          "path": "libraries/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar",
+          "target": "org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar",
+          "sha256": "dede75a21306b65974ecd8f87114ff6970f09fb794157a4ca09ab25c888c2bfc",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-analysis-9.10.1.jar"
+        },
+        {
+          "path": "libraries/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar",
+          "target": "org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar",
+          "sha256": "6d0abefb7cbf972ea16edb37ec14835372505063a45f976ab7ea889ed9497895",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-commons-9.10.1.jar"
+        },
+        {
+          "path": "libraries/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar",
+          "target": "org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar",
+          "sha256": "3dfb0d5b6a106cd40b5b250e39935fbf2f927f4477546a5369a3ac609cf0506b",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-tree-9.10.1.jar"
+        },
+        {
+          "path": "libraries/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar",
+          "target": "org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar",
+          "sha256": "1bb99d091fba2597dc6d51193e9bbcf0d8447e7ed96bd8f0198b18152f09655c",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-asm-util-9.10.1.jar"
+        },
+        {
+          "path": "libraries/net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar",
+          "target": "net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar",
+          "sha256": "1f0ae44db7295f8626f33b1dc0ad7f043d8954a8d6847247875fcc5dfcecc934",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-sponge-mixin-0.17.4+mixin.0.8.7.jar"
+        },
+        {
+          "path": "libraries/net/fabricmc/fabric-loader/0.19.5/fabric-loader-0.19.5.jar",
+          "target": "net/fabricmc/fabric-loader/0.19.5/fabric-loader-0.19.5.jar",
+          "sha256": "93044e4dd46de5d8136701292f05e868da096d2c9fddb4793e4fdbcc63efc695",
+          "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-lib-fabric-loader-0.19.5.jar"
+        }
+      ]
+    }
+  },
+  "fabric_source": "https://meta.fabricmc.net/",
+  "bundle_sha256": "c457445dc69c73b7d85080dae0c636cc3ef9ac453a5a80736625fdfa6f20afbb"
+}

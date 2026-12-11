@@ -1,0 +1,297 @@
+{
+  "release": "0.3.89",
+  "loader": "0.19.5",
+  "assets": "0.3.20",
+  "versions": {
+    "1.21.8": {
+      "version": "1.21.8",
+      "files": [
+        {
+          "file": "fabric-api-0.136.1+1.21.8.jar",
+          "sha256": "24c2c9c7fa1f969982ddf142a5f17b356b88a5eb1cb1ece9c287a588f3451233",
+          "size": 2269700,
+          "urls": [
+            "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.89/fabric-api-0.136.1+1.21.8.jar",
+            "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.89/fabric-api-0.136.1+1.21.8.jar",
+            "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-api-0.136.1+1.21.8.jar"
+          ]
+        },
+        {
+          "file": "Gunbed-Zombie-1.21.8-0.3.89.jar",
+          "sha256": "cebd8220e0455c813e26cc6a39bce9cefbf601265c84ae984a33505d49388fbe",
+          "size": 103256816,
+          "urls": [
+            "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/Gunbed-Zombie-1.21.8-0.3.89.jar"
+          ]
+        }
+      ],
+      "downloadBytes": 105526516
+    },
+    "1.21.9": {
+      "version": "1.21.9",
+      "files": [
+        {
+          "file": "fabric-api-0.134.1+1.21.9.jar",
+          "sha256": "43e7bf24789b5d841690d942efc274478a50fbfd943e8838f8fbc4de8162a970",
+          "size": 2290371,
+          "urls": [
+            "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.89/fabric-api-0.134.1+1.21.9.jar",
+            "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.89/fabric-api-0.134.1+1.21.9.jar",
+            "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-api-0.134.1+1.21.9.jar"
+          ]
+        },
+        {
+          "file": "Gunbed-Zombie-1.21.9-0.3.89.jar",
+          "sha256": "1057e779d88d4c8d3d690c1a24102fdb89ee921fe6f6e285e58eaf1d6191424e",
+          "size": 103325254,
+          "urls": [
+            "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/Gunbed-Zombie-1.21.9-0.3.89.jar"
+          ]
+        }
+      ],
+      "downloadBytes": 105615625
+    },
+    "1.21.10": {
+      "version": "1.21.10",
+      "files": [
+        {
+          "file": "fabric-api-0.138.4+1.21.10.jar",
+          "sha256": "4dd5d07067d5cf3e874d2780806c3da223819d39b28d6296c1005a36f2d0a5e4",
+          "size": 2375888,
+          "urls": [
+            "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.89/fabric-api-0.138.4+1.21.10.jar",
+            "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.89/fabric-api-0.138.4+1.21.10.jar",
+            "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-api-0.138.4+1.21.10.jar"
+          ]
+        },
+        {
+          "file": "Gunbed-Zombie-1.21.10-0.3.89.jar",
+          "sha256": "74015b4d8dcdeeeca74b272eaf6af2cbf6f00e0bb962f5a08459ed340e991aca",
+          "size": 103325515,
+          "urls": [
+            "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/Gunbed-Zombie-1.21.10-0.3.89.jar"
+          ]
+        }
+      ],
+      "downloadBytes": 105701403
+    },
+    "1.21.11": {
+      "version": "1.21.11",
+      "files": [
+        {
+          "file": "fabric-api-0.141.6+1.21.11.jar",
+          "sha256": "bdff7fd7e220085cfad2ff9b1f40dde6534ae0b96cf378f97a374bc54cb9ed0f",
+          "size": 2426039,
+          "urls": [
+            "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.89/fabric-api-0.141.6+1.21.11.jar",
+            "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.89/fabric-api-0.141.6+1.21.11.jar",
+            "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-api-0.141.6+1.21.11.jar"
+          ]
+        },
+        {
+          "file": "Gunbed-Zombie-1.21.11-0.3.89.jar",
+          "sha256": "fe6edf2f4f076f7f8c0950ec042b8cef1aefae9f7709d18e697f6012dfdb901e",
+          "size": 104178329,
+          "urls": [
+            "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/Gunbed-Zombie-1.21.11-0.3.89.jar"
+          ]
+        }
+      ],
+      "downloadBytes": 106604368
+    },
+    "26.1": {
+      "version": "26.1",
+      "files": [
+        {
+          "file": "fabric-api-0.155.3+26.1.2.jar",
+          "sha256": "7fe7bea3dbb7b2e9ff998ab583130cd62fab22ab8a5229656ff14b2e648c91dd",
+          "size": 2521340,
+          "urls": [
+            "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.89/fabric-api-0.155.3+26.1.2.jar",
+            "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.89/fabric-api-0.155.3+26.1.2.jar",
+            "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-api-0.155.3+26.1.2.jar"
+          ]
+        },
+        {
+          "file": "Gunbed-Zombie-26.1-0.3.89.jar",
+          "sha256": "319f1fff05631ae042ca233a76541133fecd50e04d16e0e3c6b7299605f98ffb",
+          "size": 104094908,
+          "urls": [
+            "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/Gunbed-Zombie-26.1-0.3.89.jar"
+          ]
+        }
+      ],
+      "downloadBytes": 106616248
+    },
+    "26.1.1": {
+      "version": "26.1.1",
+      "files": [
+        {
+          "file": "fabric-api-0.155.3+26.1.2.jar",
+          "sha256": "7fe7bea3dbb7b2e9ff998ab583130cd62fab22ab8a5229656ff14b2e648c91dd",
+          "size": 2521340,
+          "urls": [
+            "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.89/fabric-api-0.155.3+26.1.2.jar",
+            "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.89/fabric-api-0.155.3+26.1.2.jar",
+            "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-api-0.155.3+26.1.2.jar"
+          ]
+        },
+        {
+          "file": "Gunbed-Zombie-26.1.1-0.3.89.jar",
+          "sha256": "7287580390e64d8197bb9fd38770d2f8a37bc33baec42f169046ec754258f79f",
+          "size": 104096813,
+          "urls": [
+            "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/Gunbed-Zombie-26.1.1-0.3.89.jar"
+          ]
+        }
+      ],
+      "downloadBytes": 106618153
+    },
+    "26.1.2": {
+      "version": "26.1.2",
+      "files": [
+        {
+          "file": "fabric-api-0.155.3+26.1.2.jar",
+          "sha256": "7fe7bea3dbb7b2e9ff998ab583130cd62fab22ab8a5229656ff14b2e648c91dd",
+          "size": 2521340,
+          "urls": [
+            "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.89/fabric-api-0.155.3+26.1.2.jar",
+            "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.89/fabric-api-0.155.3+26.1.2.jar",
+            "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-api-0.155.3+26.1.2.jar"
+          ]
+        },
+        {
+          "file": "Gunbed-Zombie-26.1.2-0.3.89.jar",
+          "sha256": "5aa86c226fd2d97261362cc817d3d850497d9db161d3e3b0b5c90b27fbe88425",
+          "size": 104250306,
+          "urls": [
+            "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/Gunbed-Zombie-26.1.2-0.3.89.jar"
+          ]
+        }
+      ],
+      "downloadBytes": 106771646
+    },
+    "26.2": {
+      "version": "26.2",
+      "files": [
+        {
+          "file": "fabric-api-0.161.0+26.2.jar",
+          "sha256": "e5b858ceb13290c274e31cb888ff5a1a40cb91067e7ffab0b5b775aec51e216a",
+          "size": 2566123,
+          "urls": [
+            "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.89/fabric-api-0.161.0+26.2.jar",
+            "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.89/fabric-api-0.161.0+26.2.jar",
+            "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-api-0.161.0+26.2.jar"
+          ]
+        },
+        {
+          "file": "Gunbed-Zombie-26.2-0.3.89.jar",
+          "sha256": "b2b9c6954f4cd97ccad4949fa5ffbcc37f585d1f07b7c838dae13ab89dc65d84",
+          "size": 104198507,
+          "urls": [
+            "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/Gunbed-Zombie-26.2-0.3.89.jar"
+          ]
+        }
+      ],
+      "downloadBytes": 106764630
+    },
+    "26.3": {
+      "version": "26.3",
+      "files": [
+        {
+          "file": "fabric-api-0.165.2+26.3.jar",
+          "sha256": "2612a078a5daa06d9a14cabad40fe66de36b8cb22ee8cdf346d5d9894478c392",
+          "size": 1779306,
+          "urls": [
+            "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.89/fabric-api-0.165.2+26.3.jar",
+            "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.89/fabric-api-0.165.2+26.3.jar",
+            "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/fabric-api-0.165.2+26.3.jar"
+          ]
+        },
+        {
+          "file": "Gunbed-Zombie-26.3-0.3.89.jar",
+          "sha256": "e2220fce720b15524851ae8b23edcdb5ac40d2cf86d03057a1f0f6657bff2e4b",
+          "size": 104232050,
+          "urls": [
+            "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.89/Gunbed-Zombie-26.3-0.3.89.jar"
+          ]
+        }
+      ],
+      "downloadBytes": 106011356
+    }
+  },
+  "thirdParty": "# Sources and assets\n\nThe geometry helpers in `kr.mzs.gunbedvisual.model` are adapted from\n[TACZ-FabricContinued](https://github.com/kalkulator777/TACZ-FabricContinued),\nbranch `1.21.11`, retaining GPL-3.0 terms. `LICENSE` contains the licence.\nThe exact upstream commit is `aa1ba11c3ea84d4079833d03872e9a2e7fd5d1e5`.\nThe mesh coordinate system follows that implementation. Gunbed's networking,\nversion adapters and animation timing are separate from TaCZ's combat code.\n\nTaCZ's original art assets have separate CC BY-NC-ND-4.0 terms. They are not\nrelicensed as GPL by this project. Source art is kept byte-for-byte unchanged;\ndo not redistribute altered art or treat it as freely editable commercial art.\nThe paid Exception Armorer pack shown in the reference video is not included.\n\nOriginal project: https://github.com/MCModderAnchor/TACZ\nArt licence: https://creativecommons.org/licenses/by-nc-nd/4.0/\n\nThe distribution also includes the [Nuit skybox renderer](https://github.com/FlashyReese/nuit)\nby FlashyReese, under the MIT licence, and Fabric API under Apache-2.0.\nFor Minecraft 1.21.9 and 1.21.10, Gunbed provides compatibility builds from\nNuit's `1.21.8/dev` commit `d17a1599aaa021b18a0d98d7ceef95ff51257ac9`.\nThose builds adapt key categories, resource reloads, the celestial rendering\ntype and the sky-pass method signature. Their complete sources and MIT licence\nare included in `source/Nuit-Gunbed-ports.zip`. Other Nuit JARs are unmodified upstream releases.\nNuit renders metadata converted from the user's local Dewier pack; the original\nimage files remain unchanged. That user-supplied pack is delivered separately\nas the server resource pack, not inside these client mod JARs.\n\n\n## TRG-21 reference model and sounds\n\nTRG-21 Infinity D geometry, UVs and four skeletal clips: Tettra / Jeongtae Kim; textures: CryTek. Original game: Sudden Attack. Public source: https://blog.jeongtae.com/css-서든어택-trg21인피니티d-스킨-완성-배포/ . Original attribution is retained; these artworks are not relicensed under the client code GPL. Classic DTX texture was supplied by the server owner; its pixels remain unchanged after format decoding. Minecraft player skin is rendered separately and follows the imported arm bones. Source engine binary layouts were consulted from ValveSoftware/source-sdk-2013; no Source engine runtime code is included.\n\n\n## Classic TRG reference update (0.3.4)\nThe supplied MiniSudden standalone pack contains TRG-shaped DirectX meshes named mk23.x/mk23sd.x and their mk23.bmp texture. The Gunbed converter retains the mesh topology and UVs, rigs its magazine and bolt, and uses the player's Minecraft skin for native Minecraft block-arm rendering. The JTK donor rig is retimed using observed landmarks in the user-provided review https://www.youtube.com/watch?v=UzyyS6ncmMU . Original Sudden Attack animation data was not supplied; these are adapted poses. No silenced shot audio from the review is included. The existing normal TRG shot is retained.\n\n## Gunbed renewal assets (0.3.6)\nQA grenade/incendiary/flashbang models and sheet textures are converted from the server owner’s local zombie-server resource pack. Churi team equipment and selected team block textures are copied from the owner’s local Churi pack. Turret silhouettes are adapted from the four owner-supplied model archives; these artworks retain their original ownership and are not relicensed as client code. ThrowablePose is newly authored Gunbed code.\n\n\n## Combat update (0.3.8)\nLesRaisins Tactical Equipements (xjqsh, LeComte): dagger, karambit and baseball-bat art and reference pin/throw motion. Source https://github.com/LesRaisins-Studios/LesRaisins-Tactical-Equipements . Code GPL-3.0; art remains All Rights Reserved by its authors and is not relicensed by this project. Original four owner-supplied turret meshes retain topology, UVs and normals; Gunbed adds material and team colours. M79 geometry/icon and radio TTS/filtering are newly authored here. Orbital Laser by astroneer83 is a visual reference only; none of its mod/runtime/art assets are bundled. No Counter-Strike voice samples are used.\n\n\nRadio callouts in 0.3.8: newly synthesized with Piper Joe medium (CC0 dataset), https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/joe/medium . Local generation uses Piper GPL-3.0, https://github.com/OHF-Voice/piper1-gpl . No Counter-Strike voice recording is included.\n\n## Public TaCZ 1.2.0 additions (Gunbed 0.3.11)\n\nSixteen newly public guns and six fixed optic models come from the official 1.20.1 Forge 1.2.0 release (CurseForge file 9454481; Modrinth QGCbNkTy). Archive SHA-1: 0b91b2d09f724cdf412da93370cd57d311e78e67. Existing source art remains unchanged; newly copied model, texture, animation and OGG files retain their original bytes and CC BY-NC-ND-4.0 terms. These are compatibility rendering presets, not the original Forge runtime. Exception Armorer / Bykoei paid content, beta paywalls, thermal simulation and XM157 ballistic computers are not included.\n\n## Optical clearance compatibility fix (shared assets 0.3.15)\n\nFive mounted optics now include a derived static compatibility mesh with an open optical bore. Original Bedrock geometry is retained alongside it for attribution and reproducibility; textures are unchanged. The native TaCZ lens/stencil shader is not part of Gunbed's renderer. The bake removes opaque surfaces inside the viewing aperture while retaining external housing, and is generated by tools/visual-model-check/OpticClearanceBake.java. The 1P87 already has an open window and is unchanged. No new gun pack is bundled in this update. Original artwork retains its authorship and terms; it is not relicensed as Gunbed code.\n\n\n## Public add-on compatibility (0.3.16)\n\nWeapons and Tactics 0.4.1 (ronmc), CurseForge file 9473780: 57 firearm presets, including separately named training/nonlethal variants converted into Gunbed combat presets. DeltaForce Melee Pack 0.2.0 (delta_wt), file 8136153: 11 melee presets. 42Labs 0.26.1 (42labk), file 8932770: three throwable presets (gas, delayed HE and impact HE), plus a reference throw clip retargeted to Minecraft player arms. Original art, sounds, authorship and terms remain those of the original projects. No Forge runtime classes are bundled. Gunbed's protocol, combat and renderer are separate implementations. Archive hashes and exact imported IDs are recorded in addons-v16-import.json in the compatibility source archive. Original download locations:\nhttps://www.curseforge.com/minecraft/customization/tacz-weapons-and-tactics\nhttps://www.curseforge.com/minecraft/mc-mods/deltaforce-melee-pack\nhttps://www.curseforge.com/minecraft/customization/tacz-42labs-gunpack\n\n## Sodium rendering optimization (0.3.49)\n\nThe distribution bundles unmodified official Fabric releases of [Sodium](https://modrinth.com/mod/sodium) by CaffeineMC (PolyForm-Shield-1.0.0) for Minecraft 1.21.8 through 26.3 to improve rendering performance and frame pacing. Source: https://github.com/CaffeineMC/sodium . Original binaries and licence terms remain unchanged.\n\n## Simple Blood (0.3.54)\n\nIncludes [Simple Blood](https://modrinth.com/mod/simple-blood) by Lythroo_ (used with author permission recorded by the server owner): official Fabric releases for Minecraft 1.21.11 through 26.3, and compatibility ports for Minecraft 1.21.8 through 1.21.10. Source: https://github.com/Lythroo/blood-mod . Original authorship and terms are retained.\n",
+  "nuitLicense": "The MIT License (MIT)\n\nCopyright (c) 2020 AMereBagatelle\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in\nall copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN\nTHE SOFTWARE.\n",
+  "sourceLinks": {
+    "GunbedVisuals-source.zip": {
+      "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.13/GunbedVisuals-source.zip",
+      "sha256": "db10a670ff3f45504b815b2364b760eb11f9a5b97d4cf59f80fd36b316e452aa",
+      "size": 71532382,
+      "mirrors": [
+        "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.13/GunbedVisuals-source.zip",
+        "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/094dbc5c09bea5a9281b5c95e5fd138ebf9c0926/docs/files/v0.3.13/GunbedVisuals-source.zip"
+      ]
+    },
+    "Nuit-Gunbed-ports.zip": {
+      "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.13/Nuit-Gunbed-ports.zip",
+      "sha256": "bf9fe965680bb40775db031cbc372060ec6bce1afc831f816342b926a38be31a",
+      "size": 179303,
+      "mirrors": [
+        "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.13/Nuit-Gunbed-ports.zip",
+        "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/094dbc5c09bea5a9281b5c95e5fd138ebf9c0926/docs/files/v0.3.13/Nuit-Gunbed-ports.zip"
+      ]
+    },
+    "Optic-compatibility-source.zip": {
+      "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.15/Optic-compatibility-source.zip",
+      "sha256": "6202ef38b1dc9ed470644d839de69b895857c3a36f24ef2e8c70fc3673b808b4",
+      "size": 892775,
+      "mirrors": [
+        "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.15/Optic-compatibility-source.zip",
+        "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.15/Optic-compatibility-source.zip"
+      ]
+    },
+    "Gunbed-v16-source.zip": {
+      "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.16/Gunbed-v16-source.zip",
+      "sha256": "c23e7151fd7c330fd98462fbbd6f23a24eced60214b0efd5368a59e47564995b",
+      "size": 744436,
+      "mirrors": [
+        "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.16/Gunbed-v16-source.zip",
+        "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.16/Gunbed-v16-source.zip"
+      ]
+    },
+    "Gunbed-v17-source.zip": {
+      "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.17/Gunbed-v17-source.zip",
+      "sha256": "bae0f3b52b0ae3ee23bb2cdf64f7a5a7486bd2c4f6a424227c212e079e022359",
+      "size": 777096,
+      "mirrors": [
+        "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.17/Gunbed-v17-source.zip",
+        "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.17/Gunbed-v17-source.zip"
+      ]
+    },
+    "Gunbed-neural-source.zip": {
+      "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.19/Gunbed-neural-source.zip",
+      "sha256": "4fa4283da318f690188b370ba13fe206809723680241c0984f08f8b56273eb41",
+      "size": 821695,
+      "mirrors": [
+        "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.19/Gunbed-neural-source.zip",
+        "https://raw.githubusercontent.com/churigame1234-ux/gunbed-installer/main/docs/files/v0.3.19/Gunbed-neural-source.zip"
+      ]
+    },
+    "Texture-separation-source.zip": {
+      "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.20/Texture-separation-source.zip",
+      "size": 8693,
+      "sha256": "c43eaafbcbec1db4f2d21a40e2656d2ddfd7a5d17a5b3f3a5bdc4c06e2d5f1ed",
+      "mirrors": [
+        "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.20/Texture-separation-source.zip"
+      ]
+    },
+    "Zombie-renewal-source.zip": {
+      "url": "https://github.com/churigame1234-ux/gunbed-installer/releases/download/v0.3.21/Zombie-renewal-source.zip",
+      "sha256": "f64883ca095009cd49e6e5a1737fda1851e0af3c6e1a8602a2e16e79278324b5",
+      "size": 511307,
+      "mirrors": [
+        "https://churigame1234-ux.github.io/gunbed-installer/files/v0.3.21/Zombie-renewal-source.zip"
+      ]
+    }
+  }
+}
